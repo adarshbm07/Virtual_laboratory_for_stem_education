@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Electric Motor — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_electric_motor.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>⚡ Electric Motor — Working Model</h1>
+  <p>Observe how the coil rotates due to electromagnetic forces when current flows.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Column -->
+    <div class="steps">
+      <h3>Step-by-Step Procedure:</h3>
+      <ol>
+        <li>Connect the coil to the power supply using proper terminals.</li>
+        <li>Ensure the switch is OFF before connecting the circuit.</li>
+        <li>Turn on the switch to allow current through the coil.</li>
+        <li>Observe the coil rotate due to electromagnetic forces.</li>
+        <li>Note the direction of rotation; reverse polarity to see the opposite rotation.</li>
+        <li>Switch off the power supply after observation.</li>
+        <li>Mark the experiment as completed.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Column -->
+    <div class="simulation">
+      <canvas id="motorCanvas" width="600" height="350"></canvas>
+      <div class="meters">
+        <span>Current: <span id="currentDisplay">0</span> A</span>
+      </div>
+      <div class="controls">
+        <input type="range" id="speedRange" min="1" max="10" value="5">
+        <br>
+        <button id="switchBtn">🔌 Turn On</button>
+        <button id="markBtn" disabled>✅ Mark as Completed</button>
+      </div>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_electric_motor.pdf') }}" download>📘 Download Manual</a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_electric_motor.js') }}"></script>
+</body>
+</html>

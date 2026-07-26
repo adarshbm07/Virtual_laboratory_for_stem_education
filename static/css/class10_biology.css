@@ -1,0 +1,139 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+h1 { 
+  color: #0288d1; 
+  margin-bottom: 15px;
+}
+
+/* Layout */
+.experiment-layout {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.steps {
+  width: 30%;
+  text-align: left;
+  border-right: 2px solid #ddd;
+  padding-right: 20px;
+}
+
+.steps h3 {
+  color: #01579b;
+  margin-bottom: 10px;
+}
+
+.steps ol {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.steps li {
+  margin: 8px 0;
+  font-size: 15px;
+  line-height: 1.5em;
+}
+
+/* Simulation */
+.simulation {
+  width: 68%;
+  text-align: center;
+}
+
+canvas { 
+  border: 2px solid #0288d1; 
+  background: linear-gradient(to top, #e1f5fe, #ffffff); 
+  margin-bottom: 20px; 
+  border-radius: 8px; 
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Controls */
+.controls { 
+  margin: 20px 0; 
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.controls button { 
+  padding: 12px 25px; 
+  border: none; 
+  border-radius: 10px;
+  font-size: 16px; 
+  font-weight: bold;
+  color: white; 
+  cursor: pointer; 
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+}
+
+.controls button:hover { 
+  transform: scale(1.08); 
+  box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+  filter: brightness(1.08);
+}
+
+.controls button:active {
+  transform: scale(0.96);
+}
+
+/* Specific Buttons */
+#startTranspirationBtn { 
+  background: linear-gradient(135deg, #43a047, #66bb6a); /* Plant Green */
+}
+#startBloodBtn { 
+  background: linear-gradient(135deg, #c62828, #ef5350); /* Blood Red */
+}
+#markTranspirationBtn, 
+#markBloodBtn { 
+  background: linear-gradient(135deg, #2ecc71, #27ae60); /* Success Green */
+}
+
+/* Disabled Button */
+#markTranspirationBtn:disabled, 
+#markBloodBtn:disabled { 
+  opacity: 0.6; 
+  cursor: not-allowed; 
+  background: #9e9e9e !important;
+  box-shadow: none;
+}
+
+/* Manual Download */
+.manual-link {
+  display: inline-block; 
+  margin-top: 20px; 
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #0288d1, #01579b); 
+  color: white; 
+  text-decoration: none; 
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.manual-link:hover { 
+  background: linear-gradient(135deg, #0277bd, #014a75); 
+  transform: scale(1.05);
+}

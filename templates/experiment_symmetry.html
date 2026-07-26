@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Symmetry in Figures — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/symmetry.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔷 Symmetry in Geometrical Figures</h1>
+    <p>Observe how a square folds into two equal halves.</p>
+
+    <!-- Experiment -->
+    <div class="experiment">
+      <canvas id="symCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <!-- Steps -->
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol id="procedure">
+        <li>Draw a geometrical figure (square).</li>
+        <li>Draw a line through the center.</li>
+        <li>Fold along the line of symmetry.</li>
+        <li>Check if two halves overlap exactly.</li>
+      </ol>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button onclick="nextStep()">➡ Next Step</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/symmetry.pdf') }}" download>📘 Download Manual (PDF)</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/symmetry.js') }}"></script>
+</body>
+</html>

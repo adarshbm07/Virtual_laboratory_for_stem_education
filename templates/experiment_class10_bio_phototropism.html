@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Biology - Phototropism Experiment</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_bio_phototropism.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌱 Demonstration of Phototropism</h2>
+    <p>Plants bend towards light (positive phototropism). Click the button to see the effect.</p>
+
+    <div class="controls">
+      <button onclick="startExperiment()">Turn On Light</button>
+      <button onclick="resetExperiment()">Reset</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="photoCanvas" width="600" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Click "Turn On Light" to begin the experiment...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_bio_phototropism.js') }}"></script>
+</body>
+</html>

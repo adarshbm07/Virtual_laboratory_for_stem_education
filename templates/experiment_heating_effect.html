@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heating Effect of Current - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/heating_effect.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💡 Heating Effect of Current</h1>
+    <div class="experiment-layout">
+      
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps</h3>
+        <ol>
+          <li>Connect the bulb and battery using wires.</li>
+          <li>Insert a switch in the circuit.</li>
+          <li>Click on the switch to complete the circuit.</li>
+          <li>Observe whether the bulb glows or not.</li>
+        </ol>
+      </div>
+      
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <canvas id="circuitCanvas" width="500" height="300"></canvas>
+        
+        <div class="controls">
+          <button id="switch-btn" onclick="toggleCircuit()">🔘 Switch ON</button>
+          <button onclick="markExperimentComplete('heating_effect')" 
+                  id="markHeatingBtn" disabled>
+            ✅ Mark as Complete
+          </button>
+          <!-- Download Manual Button -->
+          <a href="{{ url_for('static', filename='manuals/heating_effect_manual.pdf') }}" 
+             download 
+             class="manual-btn">
+            📘 Download Manual
+          </a>
+        </div>
+        
+        <div class="observation">
+          <h3>Observation</h3>
+          <p id="observation-text">❌ The bulb is OFF. No current flows in the circuit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="{{ url_for('static', filename='js/experiments/heating_effect.js') }}"></script>
+</body>
+</html>

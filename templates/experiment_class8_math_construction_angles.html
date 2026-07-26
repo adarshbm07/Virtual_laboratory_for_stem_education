@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Construction of Special Angles — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/construction_angles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📏 Construction of Special Angles</h1>
+    <p>Construct angles of 30°, 45°, 60°, and 90° using a compass and ruler virtually.</p>
+
+    <div class="experiment">
+      <canvas id="angleCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="draw30">Draw 30° Angle</button>
+      <button id="draw45">Draw 45° Angle</button>
+      <button id="draw60">Draw 60° Angle</button>
+      <button id="draw90">Draw 90° Angle</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Start with a baseline on the canvas.</li>
+        <li>Use compass arcs to locate points for the desired angle.</li>
+        <li>Connect points to form the angle.</li>
+        <li>Repeat for all special angles.</li>
+        <li>Verify each angle using virtual protractor lines.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class8/math_construction_angles.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/construction_angles.js') }}"></script>
+</body>
+</html>

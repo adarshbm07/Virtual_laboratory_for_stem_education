@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Liquid Pressure Experiment — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/pressure_liquid.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌊 Liquid Pressure Experiment</h1>
+    <p class="lead">Change the water level to see how pressure at the base changes (P = ρ g h). Values use water density and g = 9.8 m/s².</p>
+
+    <div class="stage">
+      <svg id="liquidSVG" viewBox="0 0 320 320" aria-label="Liquid column">
+        <rect x="20" y="20" width="120" height="260" rx="6" fill="#f6fbff" stroke="#cfe9ff"/>
+        <!-- water -->
+        <rect id="water" x="20" y="200" width="120" height="80" fill="#7fd1ff"/>
+        <!-- gauge -->
+        <g transform="translate(180,20)">
+          <rect x="0" y="0" width="120" height="90" rx="8" fill="#fff" stroke="#ddd"/>
+          <text id="pressureLbl" x="60" y="34" text-anchor="middle" font-size="14" fill="#0b66a3">Pressure</text>
+          <text id="pressureValue" x="60" y="60" text-anchor="middle" font-size="20" font-weight="700">0 Pa</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="controls">
+      <label>Water height (cm): <input id="heightRange" type="range" min="1" max="200" value="80"></label>
+      <div class="info">
+        <div>Density (ρ): <strong id="rho">1000</strong> kg/m³</div>
+        <div>g: <strong id="gVal">9.8</strong> m/s²</div>
+        <div>Pressure (Pa): <strong id="pressureOut">0</strong></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Adjust the water height slider.</li>
+        <li>Observe water level change and pressure reading at the base.</li>
+        <li>Understand P = ρ g h — pressure increases linearly with depth.</li>
+        <li>Mark the experiment as completed when finished.</li>
+      </ol>
+    </div>
+
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a class="manual" href="{{ url_for('static', filename='manuals/class8/pressure_liquid.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/pressure_liquid.js') }}"></script>
+</body>
+</html>

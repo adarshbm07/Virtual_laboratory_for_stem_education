@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right,#f0f4c3,#ffffff);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+h1 { color: #f57f17; }
+
+/* Two-column layout */
+.experiment-layout {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Steps Panel */
+.steps {
+  width: 30%;
+  text-align: left;
+  padding-right: 20px;
+  border-right: 2px solid #ddd;
+}
+.steps h3 { color:#f57f17; }
+.steps li { margin: 8px 0; font-size: 15px; }
+
+/* Simulation Panel */
+.simulation {
+  width: 65%;
+  text-align: center;
+}
+canvas {
+  border: 2px solid #f57f17;
+  border-radius: 8px;
+  background: #fffde7;
+  margin-bottom: 20px;
+}
+.controls { margin: 15px 0; }
+.controls button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#splitBtn { background-color: #f57f17; }
+#markBtn { background-color: #00b300; }
+#markBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Manual link */
+.manual-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: linear-gradient(to right,#f57f17,#ffb300);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.manual-link:hover { background: linear-gradient(to right,#ef6c00,#f57f17); }

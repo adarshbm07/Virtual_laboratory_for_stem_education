@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plant Parts — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/plant_parts.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌱 Parts of a Plant</h1>
+    <p>Click on each part of the plant to learn about it.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>🔬 Steps</h3>
+        <ol>
+          <li>Observe the plant diagram carefully.</li>
+          <li>Click on the root, stem, and leaves.</li>
+          <li>Read about the function of each part in the info box.</li>
+          <li>Compare the different roles of plant parts.</li>
+          <li>Click <b>Mark as Completed</b> once you’re done.</li>
+        </ol>
+        <p><b>Observation:</b> Each part of the plant has a unique role in helping it grow and survive.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <!-- Interactive Plant SVG -->
+        <div class="plant-diagram">
+          <svg id="plantSVG" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+            <!-- Root -->
+            <path id="root" d="M100 220 C90 250, 70 280, 100 300 C130 280, 110 250, 100 220" 
+                  fill="#8D6E63" stroke="#5D4037" stroke-width="2"/>
+            
+            <!-- Stem -->
+            <rect id="stem" x="95" y="100" width="10" height="120" fill="#388E3C" rx="3"/>
+            
+            <!-- Leaves -->
+            <ellipse id="leafLeft" cx="70" cy="130" rx="30" ry="15" fill="#4CAF50"/>
+            <ellipse id="leafRight" cx="130" cy="150" rx="30" ry="15" fill="#4CAF50"/>
+            <ellipse id="leafTop" cx="100" cy="90" rx="20" ry="12" fill="#66BB6A"/>
+          </svg>
+        </div>
+
+        <!-- Info Box -->
+        <div id="infoBox" class="info-box">Click a part to learn its function.</div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <!-- Status -->
+        <div class="status" id="status">Status: Explore plant parts to enable completion.</div>
+      </div>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/Observe Plant Parts.pdf') }}" download class="manual-btn">
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/plant_parts.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magnet – Finding Poles — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/magnet_poles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧲 Magnet – Finding Poles by Suspended Magnet</h1>
+    <p>Observe how a freely suspended magnet aligns itself in the North–South direction.</p>
+
+    <!-- Experiment -->
+    <div class="experiment">
+      <div class="thread"></div>
+      <div class="magnet" id="magnet">
+        <span class="pole north">N</span>
+        <span class="pole south">S</span>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="startBtn">🎯 Suspend Magnet</button>
+      <button id="resetBtn">🔄 Reset</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+      <a class="manual-btn" href="{{ url_for('static', filename='manuals/class7/magnet_poles.pdf') }}" download>
+        📘 Download Manual (PDF)
+      </a>
+    </div>
+
+    <!-- Result -->
+    <div class="result">
+      <p id="status">Status: Waiting to start...</p>
+    </div>
+
+    <!-- Steps -->
+    <div class="note">
+      <h3>🔬 Steps to Perform:</h3>
+      <ol>
+        <li>Click <b>Suspend Magnet</b> to release the magnet.</li>
+        <li>Observe the magnet swinging freely.</li>
+        <li>After some oscillations, it aligns in the North–South direction.</li>
+        <li>The marked ends show <b>N</b> (North pole) and <b>S</b> (South pole).</li>
+      </ol>
+      <p><b>Note:</b> A freely suspended bar magnet always aligns itself along the Earth’s magnetic field.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/magnet_poles.js') }}"></script>
+</body>
+</html>

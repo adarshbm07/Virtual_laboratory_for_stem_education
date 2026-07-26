@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Use of Microscope — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class9_microscope.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>🔬 Use of Microscope</h1>
+<p>Simulate focusing a microscope to observe a specimen.</p>
+
+<div class="experiment">
+<canvas id="microscopeCanvas" width="500" height="300"></canvas>
+</div>
+
+<div class="controls">
+<label>Focus: <input type="range" id="focusInput" min="0" max="100" value="50"></label>
+<button id="markBtn" disabled>✅ Mark as Completed</button>
+</div>
+
+<div class="steps">
+<h3>Steps:</h3>
+<ol>
+<li>Place the slide with specimen on the stage.</li>
+<li>Adjust coarse and fine focus using knobs.</li>
+<li>Observe the specimen clearly.</li>
+<li>Record observations.</li>
+</ol>
+</div>
+
+<h3>Manual:</h3>
+<a class="manual-link" href="{{ url_for('static', filename='manuals/class9_microscope.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_microscope.js') }}"></script>
+</body>
+</html>

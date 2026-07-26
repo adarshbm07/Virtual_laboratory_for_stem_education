@@ -1,0 +1,97 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  color: #222;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h2 {
+  color: #0b66a3;
+}
+
+.experiment-container {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  cursor: pointer;
+}
+
+/* Flask */
+.flask {
+  width: 120px;
+  height: 180px;
+  background: rgba(173, 216, 230, 0.4);
+  border: 4px solid #0b66a3;
+  border-radius: 0 0 60px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Seeds */
+.seeds {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 20px;
+  background: repeating-radial-gradient(circle, #795548, #4e342e 6px);
+  border-radius: 10px;
+}
+
+/* Bubbles (generated in JS) */
+.bubble {
+  width: 10px;
+  height: 10px;
+  background: rgba(0,150,255,0.7);
+  border-radius: 50%;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  animation: rise 3s linear infinite;
+}
+@keyframes rise {
+  from { transform: translate(-50%, 0) scale(0.5); opacity: 1; }
+  to   { transform: translate(-50%, -160px) scale(1.2); opacity: 0; }
+}
+
+/* Tube connecting flask to limewater */
+.tube {
+  width: 60px;
+  height: 12px;
+  background: #0b66a3;
+  border-radius: 6px;
+}
+
+/* Limewater test tube */
+.limewater {
+  width: 120px;
+  height: 150px;
+  background: rgba(200, 255, 255, 0.7);
+  border: 4px solid #0b66a3;
+  border-radius: 0 0 60px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #0b66a3;
+  transition: background 2s ease, color 2s ease;
+}
+.limewater.milky {
+  background: rgba(245, 245, 220, 0.9);
+  color: #5d4037;
+}

@@ -1,0 +1,15 @@
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(to right,#fff3e0,#ffffff);text-align:center;margin:0;padding:0;}
+.container{max-width:800px;margin:40px auto;padding:30px;background:white;border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+h1{color:#ff7043;}
+canvas{border:2px solid #ff7043;border-radius:8px;background:#fff8e1;margin-bottom:20px;}
+.formula{background:#fff3e0;padding:15px;border-radius:10px;margin-bottom:20px;border:1px solid #ffab91;}
+.controls{margin:15px 0;}
+.controls input{width:70px;padding:5px;margin:0 5px;border-radius:5px;border:1px solid #ff7043;}
+.controls button{margin:5px;padding:10px 20px;border:none;border-radius:8px;font-size:15px;color:white;cursor:pointer;transition:0.3s;}
+#calcBtn{background-color:#ff7043;}
+#markBtn{background-color:#00b300;}
+#markBtn:disabled{opacity:0.5;cursor:not-allowed;}
+.steps{text-align:left;margin-top:20px;}
+.steps li{margin:8px 0;}
+.manual-link{display:inline-block;margin-top:15px;padding:10px 15px;background:linear-gradient(to right,#ff7043,#ff8a65);color:white;text-decoration:none;border-radius:5px;font-weight:bold;}
+.manual-link:hover{background:linear-gradient(to right,#e64a19,#ff7043);transform:translateY(-2px);}

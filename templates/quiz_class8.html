@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 8 Quiz — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4faff;
+      margin: 0;
+      padding: 20px;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #0b66a3;
+      border-bottom: 2px solid #0b66a3;
+      padding-bottom: 10px;
+    }
+    .question {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #f9fcff;
+    }
+    .question h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: #222;
+    }
+    label {
+      display: block;
+      padding: 6px;
+      margin: 4px 0;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+    input[type="radio"] {
+      margin-right: 8px;
+    }
+    label:hover {
+      background: #eef6ff;
+    }
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      font-size: 1rem;
+      background: #0b66a3;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #094e7a;
+    }
+    .result {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    /* ✅ Highlighting */
+    .correct { background: #d4f7d4; }   /* light green */
+    .wrong { background: #f9d6d5; }     /* light red */
+    .correct-answer { font-weight: bold; color: green; margin-left: 5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Class 8 Quiz — V-LEARN LAB</h1>
+    <form id="quizForm">
+
+      <!-- ✅ Physics -->
+      <div class="question"><h3>1. Friction always acts:</h3>
+        <label><input type="radio" name="q1" value="a"> Along motion</label>
+        <label><input type="radio" name="q1" value="b"> Opposite to motion</label>
+        <label><input type="radio" name="q1" value="c"> Upward</label>
+        <label><input type="radio" name="q1" value="d"> None</label>
+      </div>
+      <div class="question"><h3>2. Which surface has the least friction?</h3>
+        <label><input type="radio" name="q2" value="a"> Ice</label>
+        <label><input type="radio" name="q2" value="b"> Rough floor</label>
+        <label><input type="radio" name="q2" value="c"> Sand</label>
+        <label><input type="radio" name="q2" value="d"> Carpet</label>
+      </div>
+      <div class="question"><h3>3. Reflection occurs best on:</h3>
+        <label><input type="radio" name="q3" value="a"> Rough wall</label>
+        <label><input type="radio" name="q3" value="b"> Plane mirror</label>
+        <label><input type="radio" name="q3" value="c"> Wood</label>
+        <label><input type="radio" name="q3" value="d"> Black board</label>
+      </div>
+      <div class="question"><h3>4. Friction produces:</h3>
+        <label><input type="radio" name="q4" value="a"> Light</label>
+        <label><input type="radio" name="q4" value="b"> Heat</label>
+        <label><input type="radio" name="q4" value="c"> Sound</label>
+        <label><input type="radio" name="q4" value="d"> Water</label>
+      </div>
+      <div class="question"><h3>5. A polished surface has:</h3>
+        <label><input type="radio" name="q5" value="a"> More friction</label>
+        <label><input type="radio" name="q5" value="b"> Less friction</label>
+        <label><input type="radio" name="q5" value="c"> No effect</label>
+        <label><input type="radio" name="q5" value="d"> Unlimited friction</label>
+      </div>
+
+      <!-- ✅ Chemistry -->
+      <div class="question"><h3>6. Rusting requires:</h3>
+        <label><input type="radio" name="q6" value="a"> Water only</label>
+        <label><input type="radio" name="q6" value="b"> Oxygen only</label>
+        <label><input type="radio" name="q6" value="c"> Water & Oxygen</label>
+        <label><input type="radio" name="q6" value="d"> Nitrogen</label>
+      </div>
+      <div class="question"><h3>7. Heating sugar forms:</h3>
+        <label><input type="radio" name="q7" value="a"> Salt</label>
+        <label><input type="radio" name="q7" value="b"> Charcoal</label>
+        <label><input type="radio" name="q7" value="c"> Iron</label>
+        <label><input type="radio" name="q7" value="d"> None</label>
+      </div>
+      <div class="question"><h3>8. Separation by evaporation is used for:</h3>
+        <label><input type="radio" name="q8" value="a"> Salt from water</label>
+        <label><input type="radio" name="q8" value="b"> Rice from water</label>
+        <label><input type="radio" name="q8" value="c"> Iron from sand</label>
+        <label><input type="radio" name="q8" value="d"> Oil from water</label>
+      </div>
+      <div class="question"><h3>9. Rust is chemically:</h3>
+        <label><input type="radio" name="q9" value="a"> FeO</label>
+        <label><input type="radio" name="q9" value="b"> Fe₂O₃·xH₂O</label>
+        <label><input type="radio" name="q9" value="c"> Fe</label>
+        <label><input type="radio" name="q9" value="d"> Fe₃O₄</label>
+      </div>
+      <div class="question"><h3>10. Oil is used on iron to:</h3>
+        <label><input type="radio" name="q10" value="a"> Cool it</label>
+        <label><input type="radio" name="q10" value="b"> Prevent rusting</label>
+        <label><input type="radio" name="q10" value="c"> Shine it</label>
+        <label><input type="radio" name="q10" value="d"> None</label>
+      </div>
+
+      <!-- ✅ Biology -->
+      <div class="question"><h3>11. Green pigment in leaves is:</h3>
+        <label><input type="radio" name="q11" value="a"> Hemoglobin</label>
+        <label><input type="radio" name="q11" value="b"> Chlorophyll</label>
+        <label><input type="radio" name="q11" value="c"> Starch</label>
+        <label><input type="radio" name="q11" value="d"> Protein</label>
+      </div>
+      <div class="question"><h3>12. Microorganisms are observed using:</h3>
+        <label><input type="radio" name="q12" value="a"> Naked eye</label>
+        <label><input type="radio" name="q12" value="b"> Microscope</label>
+        <label><input type="radio" name="q12" value="c"> Binoculars</label>
+        <label><input type="radio" name="q12" value="d"> Telescope</label>
+      </div>
+      <div class="question"><h3>13. Respiration in germinating seeds produces:</h3>
+        <label><input type="radio" name="q13" value="a"> Nitrogen</label>
+        <label><input type="radio" name="q13" value="b"> Oxygen</label>
+        <label><input type="radio" name="q13" value="c"> Carbon dioxide</label>
+        <label><input type="radio" name="q13" value="d"> Water only</label>
+      </div>
+      <div class="question"><h3>14. Boiling a leaf in alcohol removes:</h3>
+        <label><input type="radio" name="q14" value="a"> Chlorophyll</label>
+        <label><input type="radio" name="q14" value="b"> Water</label>
+        <label><input type="radio" name="q14" value="c"> Starch</label>
+        <label><input type="radio" name="q14" value="d"> Protein</label>
+      </div>
+      <div class="question"><h3>15. Microorganisms like yeast are used in:</h3>
+        <label><input type="radio" name="q15" value="a"> Bread making</label>
+        <label><input type="radio" name="q15" value="b"> Oil extraction</label>
+        <label><input type="radio" name="q15" value="c"> Iron rusting</label>
+        <label><input type="radio" name="q15" value="d"> Plastic making</label>
+      </div>
+
+      <!-- ✅ Mathematics -->
+      <div class="question"><h3>16. Sum of angles of quadrilateral is:</h3>
+        <label><input type="radio" name="q16" value="a"> 90°</label>
+        <label><input type="radio" name="q16" value="b"> 180°</label>
+        <label><input type="radio" name="q16" value="c"> 270°</label>
+        <label><input type="radio" name="q16" value="d"> 360°</label>
+      </div>
+      <div class="question"><h3>17. In right triangle, Pythagoras theorem says:</h3>
+        <label><input type="radio" name="q17" value="a"> a²+b²=c²</label>
+        <label><input type="radio" name="q17" value="b"> a+b=c</label>
+        <label><input type="radio" name="q17" value="c"> a×b=c</label>
+        <label><input type="radio" name="q17" value="d"> a²-b²=c²</label>
+      </div>
+      <div class="question"><h3>18. Polygon with 5 sides:</h3>
+        <label><input type="radio" name="q18" value="a"> Quadrilateral</label>
+        <label><input type="radio" name="q18" value="b"> Pentagon</label>
+        <label><input type="radio" name="q18" value="c"> Hexagon</label>
+        <label><input type="radio" name="q18" value="d"> Triangle</label>
+      </div>
+      <div class="question"><h3>19. In quadrilateral construction, we need:</h3>
+        <label><input type="radio" name="q19" value="a"> 1 side</label>
+        <label><input type="radio" name="q19" value="b"> 3 sides</label>
+        <label><input type="radio" name="q19" value="c"> At least 5 conditions</label>
+        <label><input type="radio" name="q19" value="d"> None</label>
+      </div>
+      <div class="question"><h3>20. In right triangle, the longest side is:</h3>
+        <label><input type="radio" name="q20" value="a"> Base</label>
+        <label><input type="radio" name="q20" value="b"> Height</label>
+        <label><input type="radio" name="q20" value="c"> Hypotenuse</label>
+        <label><input type="radio" name="q20" value="d"> Median</label>
+      </div>
+
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="resultBox"></div>
+  </div>
+
+  <script>
+    const answers = {
+      q1:"b",q2:"a",q3:"b",q4:"b",q5:"b",
+      q6:"c",q7:"b",q8:"a",q9:"b",q10:"b",
+      q11:"b",q12:"b",q13:"c",q14:"a",q15:"a",
+      q16:"d",q17:"a",q18:"b",q19:"c",q20:"c"
+    };
+
+    function submitQuiz() {
+      let form = document.getElementById("quizForm");
+      let score = 0;
+      let total = Object.keys(answers).length;
+
+      // Reset styles
+      form.querySelectorAll("label").forEach(l => {
+        l.classList.remove("correct","wrong");
+        let oldSpan = l.querySelector(".correct-answer");
+        if (oldSpan) oldSpan.remove();
+      });
+
+      for (let key in answers) {
+        let selected = form.querySelector(`input[name="${key}"]:checked`);
+        let correctVal = answers[key];
+
+        if (selected) {
+          if (selected.value === correctVal) {
+            score++;
+            selected.parentElement.classList.add("correct");
+          } else {
+            selected.parentElement.classList.add("wrong");
+            // Show correct answer only if attempted
+            let correctOption = form.querySelector(`input[name="${key}"][value="${correctVal}"]`);
+            if (correctOption) {
+              let span = document.createElement("span");
+              span.className = "correct-answer";
+              span.textContent = "✔ Correct";
+              correctOption.parentElement.appendChild(span);
+            }
+          }
+        }
+      }
+
+      document.getElementById("resultBox").innerHTML =
+        `You scored ${score} / ${total} (${Math.round(score/total*100)}%)`;
+
+      // Disable all inputs
+      form.querySelectorAll("input[type=radio]").forEach(inp => inp.disabled = true);
+      document.getElementById("submitBtn").disabled = true;
+      document.getElementById("submitBtn").style.background = "#ccc";
+      document.getElementById("submitBtn").style.cursor = "not-allowed";
+
+      // Update backend progress
+      fetch("/update_progress", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({class:8, quiz:`${score}/${total}`})
+      });
+    }
+  </script>
+</body>
+</html>

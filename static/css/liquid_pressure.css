@@ -1,0 +1,182 @@
+/* ================================
+   Pressure Exerted by Liquids (UI)
+   ================================ */
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #f3f9ff, #e0f2ff);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: 40px auto;
+  padding: 30px;
+  width: 85%;
+  max-width: 1200px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #0b66a3;
+  margin-bottom: 10px;
+}
+
+.intro {
+  text-align: center;
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* Two-column layout */
+.experiment-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+/* LEFT: Steps */
+.steps {
+  width: 30%;
+  text-align: left;
+}
+
+.steps h3 {
+  color: #01579b;
+  margin-bottom: 12px;
+}
+
+.steps ol {
+  list-style: decimal inside;
+  padding-left: 0;
+}
+
+.steps li {
+  margin: 10px 0;
+  font-size: 15px;
+  line-height: 1.6em;
+}
+
+/* RIGHT: Simulation column */
+.simulation {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;
+  position: relative;
+}
+
+/* Experiment wrapper (tank container) */
+.experiment {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  position: relative;
+}
+
+/* Tank */
+.tank {
+  width: 150px;
+  height: 250px;
+  background: linear-gradient(to top, #cce7ff, #e6f3ff);
+  border: 4px solid #0b66a3;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Holes */
+.hole {
+  width: 8px;
+  height: 8px;
+  background: #000;
+  border-radius: 50%;
+  position: absolute;
+  right: -6px;
+}
+.hole1 { top: 60px; }
+.hole2 { top: 120px; }
+.hole3 { top: 180px; }
+
+/* Streams */
+.stream {
+  position: absolute;
+  left: calc(100% + 12px);
+  height: 6px;
+  background: #33b1ff;
+  border-radius: 4px;
+  transition: width 0.8s ease-in-out;
+  width: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+#stream1 { top: 60px; }
+#stream2 { top: 120px; }
+#stream3 { top: 180px; }
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.controls button,
+.controls .manual-btn {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+/* Button colors */
+#fillBtn { background: #3498db; color: #fff; }
+#emptyBtn { background: #e74c3c; color: #fff; }
+#markBtn { background: #2ecc71; color: #fff; }
+#markBtn:disabled { background: #ccc; cursor: not-allowed; }
+.manual-btn { background: #ff9800; color: white; text-decoration: none; }
+.manual-btn:hover { background: #e68900; transform: scale(1.05); }
+
+/* Observation box */
+.observation {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 15px;
+}
+.observation p {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #f1f8ff;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .experiment-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  .steps, .simulation {
+    width: 100%;
+    text-align: center;
+  }
+  .stream { left: calc(100% + 8px); }
+}

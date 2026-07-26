@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Electrostatic Charges — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/electrostatic.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ Electrostatic Charges Experiment</h1>
+    <p class="lead">Rub the balloon and see how it attracts paper pieces. Try discharging to stop the attraction.</p>
+
+    <div class="stage">
+      <div class="balloon-area">
+        <div id="balloon" class="balloon">🎈</div>
+        <div id="hand" class="hand">🧤</div>
+        <div id="paperHolder" class="paper-holder">
+          <div class="paper" id="p1">•</div>
+          <div class="paper" id="p2">•</div>
+          <div class="paper" id="p3">•</div>
+          <div class="paper" id="p4">•</div>
+          <div class="paper" id="p5">•</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="rubBtn">🧼 Rub Balloon</button>
+      <button id="attractBtn" disabled>✨ Attract Papers</button>
+      <button id="dischargeBtn" disabled>⚪ Discharge</button>
+    </div>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Rub the balloon using the cloth (click "Rub Balloon").</li>
+        <li>Click "Attract Papers" to see pieces move toward the balloon.</li>
+        <li>Click "Discharge" to neutralize the charge.</li>
+        <li>Mark the experiment as completed when done.</li>
+      </ol>
+    </div>
+
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a class="manual" href="{{ url_for('static', filename='manuals/class8/electrostatic.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/electrostatic.js') }}"></script>
+</body>
+</html>

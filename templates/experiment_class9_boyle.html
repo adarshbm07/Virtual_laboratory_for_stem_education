@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 9 Physics - Boyle's Law</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_boyle.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>⚖️ Verification of Boyle’s Law</h2>
+    <p>Adjust piston height (volume). Observe how pressure changes inversely.</p>
+
+    <div class="controls">
+      <label>Volume (cm³): <span id="volVal">200</span></label>
+      <input type="range" id="volumeSlider" min="50" max="300" step="10" value="200" oninput="updateVolume(this.value)">
+      <p>Pressure (P) ∝ 1/V</p>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="boyleCanvas" width="400" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">At volume 200 cm³, pressure is proportional to 1/200.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_boyle.js') }}"></script>
+</body>
+</html>

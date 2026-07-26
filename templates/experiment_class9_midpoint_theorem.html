@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Verify Midpoint Theorem</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_math_midpoint.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Verify Midpoint Theorem (Triangle)</h1>
+    <p>Drag vertices A, B, C to change the triangle. The midpoints of AB and AC are shown (M and N). The segment MN should be parallel to BC and MN = ½·BC.</p>
+
+    <div class="controls">
+      <button id="resetBtn" class="btn">Reset</button>
+      <label><input type="checkbox" id="showHelpers" checked> Show helpers (midpoints & labels)</label>
+    </div>
+
+    <div class="viz">
+      <canvas id="midCanvas" width="820" height="520"></canvas>
+    </div>
+
+    <div class="info">
+      <div>BC length: <span id="bcLen">—</span> px</div>
+      <div>MN length: <span id="mnLen">—</span> px</div>
+      <div>Ratio MN/BC: <span id="ratio">—</span></div>
+      <div>Angle between MN & BC: <span id="angleDiff">—</span>°</div>
+    </div>
+
+    <p id="result" class="result">Move points to test the theorem. The verification uses numeric tolerance (±2%).</p>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_math_midpoint.js') }}"></script>
+</body>
+</html>

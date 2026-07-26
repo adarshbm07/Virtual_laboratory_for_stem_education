@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 9 Biology - Plant & Animal Cell Study</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_cell_study.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔬 Plant & Animal Cell Study (Microscope)</h2>
+    <p>Switch between plant and animal cell slides, adjust the microscope focus/zoom, and toggle labels.</p>
+
+    <div class="controls">
+      <div class="row">
+        <label for="slideType">Slide:</label>
+        <select id="slideType" onchange="changeSlide()">
+          <option value="plant">Plant Cell (Onion Peel)</option>
+          <option value="animal">Animal Cell (Cheek Cell)</option>
+        </select>
+
+        <label for="stain">Staining:</label>
+        <select id="stain" onchange="changeStain()">
+          <option value="none">None</option>
+          <option value="iodine">Iodine</option>
+          <option value="methylene">Methylene Blue</option>
+        </select>
+
+        <label class="chk">
+          <input type="checkbox" id="showLabels" checked onchange="toggleLabels()"> Show Labels
+        </label>
+      </div>
+
+      <div class="row sliders">
+        <label>Zoom: <span id="zoomVal">1.0x</span></label>
+        <input type="range" id="zoom" min="1" max="3" step="0.1" value="1" oninput="updateZoom(this.value)">
+
+        <label>Focus: <span id="focusVal">50%</span></label>
+        <input type="range" id="focus" min="0" max="100" step="1" value="50" oninput="updateFocus(this.value)">
+      </div>
+    </div>
+
+    <div class="microscope">
+      <div class="stage">
+        <canvas id="cellCanvas" width="640" height="420"></canvas>
+      </div>
+      <div class="nosepiece">
+        <button class="lens" data-zoom="1" onclick="setLens(this)">4×</button>
+        <button class="lens" data-zoom="1.5" onclick="setLens(this)">10×</button>
+        <button class="lens active" data-zoom="2" onclick="setLens(this)">40×</button>
+      </div>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Plant cells show a distinct cell wall, rectangular shape, chloroplasts (if stained), and a large central vacuole. Animal cells lack a rigid cell wall and appear more rounded.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_cell_study.js') }}"></script>
+</body>
+</html>

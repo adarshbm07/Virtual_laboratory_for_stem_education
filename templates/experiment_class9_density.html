@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Density of Irregular Solid</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class9_density.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>⚖️ Density of Irregular Solid</h1>
+<p>Use water displacement to calculate density.</p>
+
+<canvas id="densityCanvas" width="500" height="300"></canvas>
+
+<div class="controls">
+<label>Mass (g): <input type="number" id="massInput" value="50"></label>
+<label>Water Displaced (ml): <input type="number" id="volumeInput" value="20"></label>
+<button id="calculateBtn">🧮 Calculate Density</button>
+<button id="markBtn">✅ Mark as Completed</button>
+</div>
+
+<p id="result"></p>
+
+<div class="steps">
+<h3>Steps:</h3>
+<ol>
+<li>Measure mass using balance.</li>
+<li>Immerse object and measure displaced water.</li>
+<li>Density = Mass / Volume.</li>
+<li>Observe water rise in cylinder animation.</li>
+</ol>
+</div>
+
+<h3>Manual:</h3>
+<a class="manual-link" href="{{ url_for('static', filename='manuals/class9_physics_density.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_density.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transport of Water in Plants — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/transport_water.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Transport of Water in Plants</h1>
+    <p>Watch how coloured water travels up the stem and reaches the leaves.</p>
+
+    <!-- Experiment Stage -->
+    <div class="stage">
+      <div class="vase"></div>
+      <div class="stem">
+        <div class="water"></div>
+      </div>
+      <div class="leaf left-leaf" id="leaf1">🍃</div>
+      <div class="leaf right-leaf" id="leaf2">🍃</div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="startBtn">▶ Start Experiment</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <!-- Status -->
+    <p class="status" id="status">Status: Waiting to start experiment...</p>
+
+    <!-- Steps -->
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol id="stepsList">
+        <li>💧 Add coloured water into the vase.</li>
+        <li>⬆️ Water rises through the stem.</li>
+        <li>🍃 Leaves absorb the water and change colour.</li>
+        <li>🌿 Transport of water in plants is demonstrated!</li>
+      </ol>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/transport_water.pdf') }}" download>
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/transport_water.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Polygon Angle Sum - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/polygon_angle_sum.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔷 Polygon Angle Sum Property</h2>
+    <p>Move the slider to change the polygon sides and observe the interior angle sum.</p>
+
+    <div class="controls">
+      <label for="sides">Number of sides (3–12):</label>
+      <input id="sides" type="range" min="3" max="12" value="5" oninput="update()">
+      <span id="sidesVal">5</span>
+      <button onclick="update()">Draw Polygon</button>
+    </div>
+
+    <div class="visual">
+      <svg id="polySVG" width="400" height="400" viewBox="-210 -210 420 420"></svg>
+    </div>
+
+    <div class="result">
+      <p><strong>Formula:</strong> Sum of interior angles = (n - 2) × 180°</p>
+      <p id="sumText">Sum = —</p>
+      <p id="angleText">Each interior angle (regular polygon) = —</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/polygon_angle_sum.js') }}"></script>
+</body>
+</html>

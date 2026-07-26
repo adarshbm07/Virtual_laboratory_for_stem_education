@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pythagoras Theorem - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/pythagoras.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>📐 Pythagoras Theorem</h2>
+    <p>Move the sliders to change the sides of the right triangle.</p>
+
+    <div class="controls">
+      <label>Side a: <input id="a" type="range" min="50" max="220" value="120" oninput="update()"></label>
+      <span id="aVal">120</span>
+      <label>Side b: <input id="b" type="range" min="50" max="220" value="160" oninput="update()"></label>
+      <span id="bVal">160</span>
+    </div>
+
+    <div class="visual">
+      <svg id="pySVG" width="500" height="400" viewBox="0 0 500 400"></svg>
+    </div>
+
+    <div class="result">
+      <p><strong>Formula:</strong> a² + b² = c²</p>
+      <p id="calcText">a² + b² = — ; c = —</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/pythagoras.js') }}"></script>
+</body>
+</html>

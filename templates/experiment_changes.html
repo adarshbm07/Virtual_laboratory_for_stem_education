@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Physical and Chemical Changes - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/changes.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Physical vs Chemical Changes</h1>
+    <p style="text-align:center;">Understand the difference between physical and chemical changes by clicking on examples.</p>
+
+    <div class="experiment-layout">
+      <!-- ================= Steps Section ================= -->
+      <div class="steps">
+        <h3>📝 Steps of Experiment</h3>
+        <ol>
+          <li>Observe different daily-life changes like melting ice, rusting iron, etc.</li>
+          <li>Identify whether a new substance is formed or not.</li>
+          <li>Click on the given examples in the simulation panel.</li>
+          <li>Check whether the change is classified as <b>Physical</b> or <b>Chemical</b>.</li>
+          <li>After completing, click <b>Mark as Completed</b> to save progress.</li>
+        </ol>
+      </div>
+
+      <!-- ================= Simulation Section ================= -->
+      <div class="simulation">
+        <div class="items">
+          <!-- Physical Changes -->
+          <button class="change-item" data-type="physical">Melting Ice ❄️</button>
+          <button class="change-item" data-type="physical">Breaking Glass 🪟</button>
+          <button class="change-item" data-type="physical">Dissolving Salt 🧂</button>
+          <button class="change-item" data-type="physical">Boiling Water 💧</button>
+          <button class="change-item" data-type="physical">Cutting Paper ✂️</button>
+
+          <!-- Chemical Changes -->
+          <button class="change-item" data-type="chemical">Burning Paper 🔥</button>
+          <button class="change-item" data-type="chemical">Rusting Iron ⚙️</button>
+          <button class="change-item" data-type="chemical">Cooking Food 🍲</button>
+          <button class="change-item" data-type="chemical">Souring Milk 🥛</button>
+          <button class="change-item" data-type="chemical">Explosion of Firecracker 🎆</button>
+        </div>
+
+        <div id="result" class="result-box">Click an item to see result...</div>
+
+        <div class="note">
+          <p><strong>Note:</strong> Physical changes do not form new substances. Chemical changes form new substances with different properties.</p>
+        </div>
+
+        <!-- ✅ Mark as Completed Button -->
+        <div class="complete-box">
+          <button id="markCompleteBtn" disabled>Mark as Completed</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Manual:</h3>
+  <a href="{{ url_for('static', filename='manuals/class7/physical_and_chemical_changes.pdf') }}" download>
+    Download Manual (PDF)
+  </a>
+
+  <script src="{{ url_for('static', filename='js/experiments/changes.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crystallization of Copper Sulphate — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/water_crystals.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💎 Crystallization of Copper Sulphate</h1>
+    <p class="lead">Watch how crystals form when a saturated solution cools down.</p>
+
+    <div class="stage">
+      <div id="solution" class="solution">💧</div>
+      <div id="crystals" class="crystals"></div>
+    </div>
+
+    <div class="controls">
+      <button id="heatBtn">🔥 Heat Solution</button>
+      <button id="coolBtn" disabled>❄️ Cool Solution</button>
+    </div>
+
+    <p id="status">Heat the solution to saturation.</p>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Heat water and dissolve copper sulphate till saturated.</li>
+        <li>Allow the solution to cool slowly.</li>
+        <li>Observe crystal formation at the bottom.</li>
+      </ol>
+    </div>
+
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a href="{{ url_for('static', filename='manuals/class8/water_crystals.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/water_crystals.js') }}"></script>
+</body>
+</html>

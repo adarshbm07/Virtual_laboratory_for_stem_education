@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Soil Profile Study — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/soil_profile.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Soil Profile Study</h1>
+    <p>Explore the different layers of soil by digging deeper.</p>
+
+    <div class="profile" id="profile">
+      <div class="layer topsoil">🌱 Topsoil</div>
+      <div class="layer subsoil">🌾 Subsoil</div>
+      <div class="layer parent">🪨 Parent Material</div>
+      <div class="layer bedrock">⛰️ Bedrock</div>
+    </div>
+
+    <div class="controls">
+      <button id="digBtn">⛏️ Dig Deeper</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <p class="status" id="status">Status: Start digging to reveal soil layers.</p>
+
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol>
+        <li>⛏️ Start digging from the topsoil layer.</li>
+        <li>Reveal subsoil, parent material, and bedrock.</li>
+        <li>Understand the function of each layer.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/soil_profile.pdf') }}" download>
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/soil_profile.js') }}"></script>
+</body>
+</html>

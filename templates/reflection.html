@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reflection of Light - V-LEARN LAB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🪞 Reflection of Light</h1>
+    <p>Adjust the angle of incidence to see how the reflected ray changes.</p>
+
+    <div class="simulation">
+      <canvas id="mirrorCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <div class="controls">
+      <label for="angleRange">Angle of Incidence: <span id="angleDisplay">45</span>°</label>
+      <input type="range" id="angleRange" min="0" max="90" value="45">
+    </div>
+
+    <div class="note">
+      <p><strong>Note:</strong> According to the Law of Reflection, Angle of Incidence = Angle of Reflection.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

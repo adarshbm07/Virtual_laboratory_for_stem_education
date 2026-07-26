@@ -1,0 +1,15 @@
+body { font-family: Arial; background: #f0fff4; margin:0; padding:20px; }
+.container { max-width: 850px; margin:auto; background:#fff; padding:20px; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.1); }
+h1 { color:#0b6623; }
+.setup { position:relative; height:300px; margin:20px auto; display:flex; justify-content:center; align-items:flex-end; }
+.plant { position:relative; height:180px; }
+.stem { width:15px; height:120px; background:#2d862d; margin:auto; }
+.leaf { width:70px; height:40px; background:#4caf50; border-radius:50% 50% 0 50%; position:absolute; top:40px; }
+.leaf.left { left:-70px; transform:rotate(-25deg); }
+.leaf.right { left:20px; transform:rotate(25deg); }
+.bag { width:160px; height:160px; border:2px dashed #aaa; border-radius:12px; position:absolute; top:-20px; opacity:0; transition:opacity 1s; }
+.droplets { position:absolute; top:20px; width:160px; height:160px; opacity:0; }
+.droplets::after { content:"💧💧💧"; font-size:22px; color:#2196f3; position:absolute; top:40%; left:30%; }
+.controls button { margin:6px; padding:10px 16px; border:none; border-radius:8px; background:#0b6623; color:#fff; cursor:pointer; }
+.controls button:disabled { background:#ccc; cursor:not-allowed; }
+.status { font-weight:bold; margin-top:10px; }

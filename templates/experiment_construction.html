@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Construct Quadrilateral - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/construction.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>▱ Construct a Quadrilateral</h2>
+    <p>Click four points on the canvas to create the quadrilateral. Drag points to adjust.</p>
+
+    <div class="canvas-wrap">
+      <svg id="quadSVG" width="700" height="450" viewBox="0 0 700 450"></svg>
+    </div>
+
+    <div class="info">
+      <p id="infoText">Points placed: 0 / 4. Click to place the next vertex.</p>
+      <p id="lengths"></p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/construction.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Conductors and Insulators - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/conductors.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ Identify Conductors and Insulators</h1>
+    <p>Drag an item to the circuit and check if the bulb lights up!</p>
+
+    <div class="experiment-layout">
+      
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps</h3>
+        <ol>
+          <li>Pick any material from the list of items.</li>
+          <li>Drag and drop it into the circuit box.</li>
+          <li>If it is a conductor, the bulb will glow.</li>
+          <li>If it is an insulator, the bulb will remain off.</li>
+        </ol>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="circuit">
+          <img id="bulb" src="{{ url_for('static', filename='images/bulb_off.png') }}" alt="Bulb" />
+          <div class="drop-zone" id="dropZone">Drop item here</div>
+          <img src="{{ url_for('static', filename='images/battery.png') }}" alt="Battery" />
+        </div>
+
+        <div class="items">
+          <div class="item" draggable="true" data-type="conductor">Copper Wire</div>
+          <div class="item" draggable="true" data-type="insulator">Plastic</div>
+          <div class="item" draggable="true" data-type="conductor">Iron Nail</div>
+          <div class="item" draggable="true" data-type="insulator">Rubber</div>
+          <div class="item" draggable="true" data-type="conductor">Aluminium Foil</div>
+          <div class="item" draggable="true" data-type="conductor">Steel Spoon</div>
+          <div class="item" draggable="true" data-type="conductor">Key</div>
+          <div class="item" draggable="true" data-type="conductor">Coin</div>
+          <div class="item" draggable="true" data-type="insulator">Wood</div>
+          <div class="item" draggable="true" data-type="insulator">Glass</div>
+          <div class="item" draggable="true" data-type="insulator">Paper</div>
+          <div class="item" draggable="true" data-type="insulator">Eraser</div>
+        </div>
+
+        <div class="controls">
+          <button id="markConductorsBtn" disabled>✅ Mark as Complete</button>
+          <a href="{{ url_for('static', filename='manuals/class7/physics_conductors_insulators_manual_class7.pdf') }}" 
+             class="manual-btn" download>
+            📘 Download Manual
+          </a>
+        </div>
+
+        <div class="observation">
+          <h3>Observation</h3>
+          <p id="observation-text">⚡ Drop an item to test whether it is a conductor or insulator.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/conductors.js') }}"></script>
+</body>
+</html>

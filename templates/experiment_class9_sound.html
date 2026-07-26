@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resonance Tube — Class 9 Physics</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class9_sound.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🔊 Resonance Tube Experiment</h1>
+  <p>Adjust water level and observe resonance. Max sound occurs when air column resonates.</p>
+
+  <canvas id="tubeCanvas" width="500" height="300"></canvas>
+
+  <div class="controls">
+    <label>Water Level (cm):
+      <input type="range" id="waterLevel" min="5" max="50" value="25">
+    </label>
+    <button id="observeBtn">🎵 Observe Resonance</button>
+    <button id="markBtn">✅ Mark as Completed</button>
+  </div>
+
+  <div class="steps">
+    <h3>Steps:</h3>
+    <ol>
+      <li>Adjust water level using the slider.</li>
+      <li>Strike tuning fork and bring near tube.</li>
+      <li>Maximum sound indicates resonance.</li>
+      <li>Note length of air column for resonance.</li>
+    </ol>
+  </div>
+
+  <h3>Manual:</h3>
+  <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_physics_sound.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_sound.js') }}"></script>
+</body>
+</html>

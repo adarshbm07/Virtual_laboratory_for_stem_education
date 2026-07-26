@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Geometrical Constructions — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_construction.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📏 Geometrical Constructions</h1>
+    <p>Draw a perpendicular bisector and an angle bisector interactively.</p>
+
+    <div class="experiment">
+      <canvas id="constructionCanvas" width="500" height="300"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="drawPerp">Draw Perpendicular Bisector</button>
+      <button id="drawAngle">Draw Angle Bisector</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <div class="steps">
+      <h3>Step-by-Step Procedure:</h3>
+      <ol>
+        <li>Draw a line segment AB.</li>
+        <li>Use compass to draw arcs from A and B.</li>
+        <li>Mark intersection points and draw perpendicular bisector.</li>
+        <li>For angle bisector, draw arcs from vertex and intersect sides.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_construction.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_construction.js') }}"></script>
+</body>
+</html>

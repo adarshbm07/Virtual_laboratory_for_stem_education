@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Microscopic Study of Human Blood — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_biology.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🩸 Microscopic Study of Human Blood</h1>
+  <p>Observation of blood components (RBCs, WBCs, platelets) under a microscope.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Take a drop of human blood on a clean glass slide.</li>
+        <li>Spread it into a thin smear and allow it to dry.</li>
+        <li>Stain with Leishman’s stain for contrast.</li>
+        <li>Observe the slide under a compound microscope.</li>
+        <li>Identify RBCs, WBCs, and platelets.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="bloodCanvas" width="600" height="300"></canvas>
+
+      <div class="controls">
+        <button id="startBloodBtn">🔬 Start Observation</button>
+        <button id="markBloodBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <p id="bloodResult"></p>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_human_blood.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_human_blood.js') }}"></script>
+</body>
+</html>

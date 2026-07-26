@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transpiration in Plants — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_biology.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🌿 Transpiration in Plants</h1>
+  <p>Demonstration of water loss through stomata using a leafy twig in a test tube.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Take a leafy twig and insert it in a test tube filled with water.</li>
+        <li>Apply petroleum jelly on the surface of some leaves.</li>
+        <li>Expose the twig to sunlight for some time.</li>
+        <li>Observe water droplets on the walls of the test tube (due to transpiration).</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="transpirationCanvas" width="600" height="300"></canvas>
+
+      <div class="controls">
+        <button id="startTranspirationBtn">🌞 Start Experiment</button>
+        <button id="markTranspirationBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <p id="transpirationResult"></p>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_transpiration.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_transpiration.js') }}"></script>
+</body>
+</html>

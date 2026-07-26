@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Surface Area & Volume — Cube / Cuboid</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_math_sa_volume.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Surface Area & Volume — Cube / Cuboid</h1>
+    <p>Enter dimensions, choose shape (Cube or Cuboid). Results update instantly with formula hints and a simple 3D-ish preview.</p>
+
+    <div class="controls">
+      <label>Shape:
+        <select id="shapeSelect" onchange="onShapeChange()">
+          <option value="cuboid">Cuboid (l × b × h)</option>
+          <option value="cube">Cube (a)</option>
+        </select>
+      </label>
+
+      <div id="inputs">
+        <label>Length (l): <input type="number" id="l" value="10" min="0" step="0.1" onchange="compute()"></label>
+        <label>Breadth (b): <input type="number" id="b" value="5" min="0" step="0.1" onchange="compute()"></label>
+        <label>Height (h): <input type="number" id="h" value="8" min="0" step="0.1" onchange="compute()"></label>
+      </div>
+    </div>
+
+    <div class="layout">
+      <div class="viz">
+        <canvas id="saCanvas" width="420" height="300"></canvas>
+      </div>
+
+      <div class="results">
+        <h3>Results</h3>
+        <div>Surface Area: <b id="saVal">—</b> sq.units</div>
+        <div>Volume: <b id="volVal">—</b> cubic units</div>
+        <h4>Formula</h4>
+        <div id="formulaText"></div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <p>Tip: Use same value for l,b,h to see cube case in cuboid mode. Values shown to 3 decimal places.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_math_sa_volume.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Surface Area & Volume of Cube — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/cube_volume.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧊 Surface Area & Volume of Cube</h1>
+    <p>Interactively change cube dimensions and calculate surface area & volume.</p>
+
+    <div class="experiment">
+      <canvas id="cubeCanvas" width="400" height="400"></canvas>
+    </div>
+
+    <div class="controls">
+      <label>Edge Length: <input type="number" id="edgeInput" min="1" value="50"></label>
+      <button id="drawCube">Draw Cube</button>
+      <button id="calculateBtn">Calculate SA & Volume</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <p id="result"></p>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Set the edge length of the cube.</li>
+        <li>Draw the cube on the canvas.</li>
+        <li>Click "Calculate" to see Surface Area & Volume.</li>
+        <li>Understand the formulas: SA = 6 × a², Volume = a³.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class8/math_cube_volume.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/cube_volume.js') }}"></script>
+</body>
+</html>

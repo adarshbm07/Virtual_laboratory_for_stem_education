@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Triangle Angle Sum — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/triangle_property.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔺 Triangle Angle Sum Property</h1>
+    <p>Use paper cutting to verify that the sum of angles in a triangle is 180°.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Observe the triangle carefully.</li>
+          <li>Click <b>Simulate Paper Cutting</b> to cut out the angles.</li>
+          <li>Watch how each angle is placed at a straight line.</li>
+          <li>See that all three angles together form a straight angle (180°).</li>
+          <li>Click <b>Mark as Completed</b> when done.</li>
+        </ol>
+        <p><b>Observation:</b> The sum of the three angles of a triangle is 180°.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="triangle-area">
+          <svg id="triangleSVG" viewBox="0 0 300 250">
+            <!-- Triangle -->
+            <polygon id="triangle" points="150,30 40,200 260,200"
+              fill="#90caf9" stroke="#0b66a3" stroke-width="2"/>
+            
+            <!-- Angle sectors -->
+            <path id="angleA" class="angle-piece" d="M150,30 L130,70 L170,70 Z" fill="#f44336"/>
+            <path id="angleB" class="angle-piece" d="M40,200 L70,160 L90,200 Z" fill="#4caf50"/>
+            <path id="angleC" class="angle-piece" d="M260,200 L210,190 L230,160 Z" fill="#ff9800"/>
+          </svg>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="cutBtn">✂️ Simulate Paper Cutting</button>
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <!-- Status -->
+        <div id="result" class="result-box">Click simulate to start...</div>
+      </div>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/triangle_property.pdf') }}" download class="manual-btn">
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/triangle_property.js') }}"></script>
+</body>
+</html>

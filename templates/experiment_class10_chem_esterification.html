@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Esterification Reaction — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_chemistry.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🧪 Esterification Reaction</h1>
+  <p>Preparation of esters by reacting carboxylic acids with alcohols in the presence of concentrated sulfuric acid.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Take ethanol in a test tube.</li>
+        <li>Add a few drops of acetic acid.</li>
+        <li>Add concentrated H<sub>2</sub>SO<sub>4</sub> carefully as a catalyst.</li>
+        <li>Warm the mixture in a water bath for a few minutes.</li>
+        <li>Observe the fruity smell of the ester formed.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="esterificationCanvas" width="600" height="300"></canvas>
+
+      <div class="controls">
+        <button id="startEsterificationBtn">🧪 Start Reaction</button>
+        <button id="markEsterificationBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <p id="result"></p>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_esterification.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_esterification.js') }}"></script>
+</body>
+</html>

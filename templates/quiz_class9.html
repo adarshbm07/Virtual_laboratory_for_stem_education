@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 9 Quiz — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {font-family: Arial, sans-serif;background:#f4faff;margin:0;padding:20px;}
+    .wrap {max-width:900px;margin:auto;background:#fff;padding:25px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.1);}
+    h1 {text-align:center;color:#0b66a3;border-bottom:2px solid #0b66a3;padding-bottom:10px;}
+    .question {margin-bottom:20px;padding:15px;border:1px solid #ddd;border-radius:8px;background:#f9fcff;}
+    .question h3 {margin:0 0 10px;font-size:1.1rem;color:#222;}
+    label {display:block;padding:6px;margin:4px 0;cursor:pointer;border-radius:6px;transition:background 0.2s;}
+    label:hover {background:#eef6ff;}
+    button {display:block;margin:20px auto;padding:12px 25px;font-size:1rem;background:#0b66a3;color:#fff;border:none;border-radius:8px;cursor:pointer;transition:0.3s;}
+    button:hover {background:#094e7a;}
+    .result {text-align:center;font-size:1.2rem;margin-top:20px;font-weight:bold;}
+    .correct {background:#d4f7d4;}   /* ✅ light green */
+    .wrong {background:#f9d6d5;}     /* ❌ light red */
+    .correct-answer {font-weight:bold;color:green;margin-left:5px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Class 9 Quiz — V-LEARN LAB</h1>
+    <form id="quizForm">
+      <!-- ✅ Physics -->
+      <div class="question"><h3>1. Laws of reflection state:</h3>
+        <label><input type="radio" name="q1" value="a"> i = r</label>
+        <label><input type="radio" name="q1" value="b"> i > r</label>
+        <label><input type="radio" name="q1" value="c"> i < r</label>
+        <label><input type="radio" name="q1" value="d"> none</label>
+      </div>
+      <div class="question"><h3>2. Refraction occurs due to:</h3>
+        <label><input type="radio" name="q2" value="a"> Change in speed</label>
+        <label><input type="radio" name="q2" value="b"> Change in mass</label>
+        <label><input type="radio" name="q2" value="c"> Change in color</label>
+        <label><input type="radio" name="q2" value="d"> None</label>
+      </div>
+      <div class="question"><h3>3. Boyle’s law is about:</h3>
+        <label><input type="radio" name="q3" value="a"> V ∝ P</label>
+        <label><input type="radio" name="q3" value="b"> V ∝ T</label>
+        <label><input type="radio" name="q3" value="c"> P ∝ T</label>
+        <label><input type="radio" name="q3" value="d"> None</label>
+      </div>
+      <div class="question"><h3>4. Angle of incidence =</h3>
+        <label><input type="radio" name="q4" value="a"> Angle of refraction</label>
+        <label><input type="radio" name="q4" value="b"> Angle of reflection</label>
+        <label><input type="radio" name="q4" value="c"> 90°</label>
+        <label><input type="radio" name="q4" value="d"> None</label>
+      </div>
+      <div class="question"><h3>5. In glass slab experiment, emergent ray is:</h3>
+        <label><input type="radio" name="q5" value="a"> Parallel to incident ray</label>
+        <label><input type="radio" name="q5" value="b"> Perpendicular</label>
+        <label><input type="radio" name="q5" value="c"> Same direction</label>
+        <label><input type="radio" name="q5" value="d"> Random</label>
+      </div>
+
+      <!-- ✅ Chemistry -->
+      <div class="question"><h3>6. Salt + sand + NH₄Cl is separated by:</h3>
+        <label><input type="radio" name="q6" value="a"> Sublimation</label>
+        <label><input type="radio" name="q6" value="b"> Filtration</label>
+        <label><input type="radio" name="q6" value="c"> Sedimentation</label>
+        <label><input type="radio" name="q6" value="d"> None</label>
+      </div>
+      <div class="question"><h3>7. Metals + acid gives:</h3>
+        <label><input type="radio" name="q7" value="a"> H₂ gas</label>
+        <label><input type="radio" name="q7" value="b"> CO₂</label>
+        <label><input type="radio" name="q7" value="c"> O₂</label>
+        <label><input type="radio" name="q7" value="d"> N₂</label>
+      </div>
+      <div class="question"><h3>8. Law of conservation of mass states:</h3>
+        <label><input type="radio" name="q8" value="a"> Mass is created</label>
+        <label><input type="radio" name="q8" value="b"> Mass destroyed</label>
+        <label><input type="radio" name="q8" value="c"> Mass neither created nor destroyed</label>
+        <label><input type="radio" name="q8" value="d"> None</label>
+      </div>
+      <div class="question"><h3>9. Gas from Zn + HCl is:</h3>
+        <label><input type="radio" name="q9" value="a"> H₂</label>
+        <label><input type="radio" name="q9" value="b"> O₂</label>
+        <label><input type="radio" name="q9" value="c"> CO₂</label>
+        <label><input type="radio" name="q9" value="d"> N₂</label>
+      </div>
+      <div class="question"><h3>10. Sublimation separates:</h3>
+        <label><input type="radio" name="q10" value="a"> NH₄Cl</label>
+        <label><input type="radio" name="q10" value="b"> NaCl</label>
+        <label><input type="radio" name="q10" value="c"> Sand</label>
+        <label><input type="radio" name="q10" value="d"> Water</label>
+      </div>
+
+      <!-- ✅ Biology -->
+      <div class="question"><h3>11. Plant cell wall is made of:</h3>
+        <label><input type="radio" name="q11" value="a"> Cellulose</label>
+        <label><input type="radio" name="q11" value="b"> Protein</label>
+        <label><input type="radio" name="q11" value="c"> Lipid</label>
+        <label><input type="radio" name="q11" value="d"> Sugar</label>
+      </div>
+      <div class="question"><h3>12. Osmosis occurs due to:</h3>
+        <label><input type="radio" name="q12" value="a"> Diffusion of water</label>
+        <label><input type="radio" name="q12" value="b"> Active transport</label>
+        <label><input type="radio" name="q12" value="c"> Proteins</label>
+        <label><input type="radio" name="q12" value="d"> None</label>
+      </div>
+      <div class="question"><h3>13. Respiration in seeds produces:</h3>
+        <label><input type="radio" name="q13" value="a"> CO₂</label>
+        <label><input type="radio" name="q13" value="b"> O₂</label>
+        <label><input type="radio" name="q13" value="c"> H₂</label>
+        <label><input type="radio" name="q13" value="d"> N₂</label>
+      </div>
+      <div class="question"><h3>14. Animal cell lacks:</h3>
+        <label><input type="radio" name="q14" value="a"> Cell wall</label>
+        <label><input type="radio" name="q14" value="b"> Cytoplasm</label>
+        <label><input type="radio" name="q14" value="c"> Nucleus</label>
+        <label><input type="radio" name="q14" value="d"> Mitochondria</label>
+      </div>
+      <div class="question"><h3>15. Osmosis in potato shows:</h3>
+        <label><input type="radio" name="q15" value="a"> Water movement</label>
+        <label><input type="radio" name="q15" value="b"> Gas movement</label>
+        <label><input type="radio" name="q15" value="c"> Protein transfer</label>
+        <label><input type="radio" name="q15" value="d"> None</label>
+      </div>
+
+      <!-- ✅ Math -->
+      <div class="question"><h3>16. Angle sum of quadrilateral is:</h3>
+        <label><input type="radio" name="q16" value="a"> 360°</label>
+        <label><input type="radio" name="q16" value="b"> 180°</label>
+        <label><input type="radio" name="q16" value="c"> 270°</label>
+        <label><input type="radio" name="q16" value="d"> 90°</label>
+      </div>
+      <div class="question"><h3>17. Midpoint theorem: line joining midpoints is:</h3>
+        <label><input type="radio" name="q17" value="a"> Parallel to base</label>
+        <label><input type="radio" name="q17" value="b"> Perpendicular</label>
+        <label><input type="radio" name="q17" value="c"> Same length</label>
+        <label><input type="radio" name="q17" value="d"> None</label>
+      </div>
+      <div class="question"><h3>18. SA of cube =</h3>
+        <label><input type="radio" name="q18" value="a"> 6a²</label>
+        <label><input type="radio" name="q18" value="b"> 4a²</label>
+        <label><input type="radio" name="q18" value="c"> 2a²</label>
+        <label><input type="radio" name="q18" value="d"> a²</label>
+      </div>
+      <div class="question"><h3>19. Volume of cuboid =</h3>
+        <label><input type="radio" name="q19" value="a"> l×b×h</label>
+        <label><input type="radio" name="q19" value="b"> l×b</label>
+        <label><input type="radio" name="q19" value="c"> 2l×b×h</label>
+        <label><input type="radio" name="q19" value="d"> l+b+h</label>
+      </div>
+      <div class="question"><h3>20. Diagonal of square =</h3>
+        <label><input type="radio" name="q20" value="a"> a√2</label>
+        <label><input type="radio" name="q20" value="b"> 2a</label>
+        <label><input type="radio" name="q20" value="c"> a/2</label>
+        <label><input type="radio" name="q20" value="d"> None</label>
+      </div>
+
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+    <div class="result" id="resultBox"></div>
+  </div>
+
+  <script>
+    const answers = {
+      q1:"a",q2:"a",q3:"a",q4:"b",q5:"a",
+      q6:"a",q7:"a",q8:"c",q9:"a",q10:"a",
+      q11:"a",q12:"a",q13:"a",q14:"a",q15:"a",
+      q16:"a",q17:"a",q18:"a",q19:"a",q20:"a"
+    };
+
+    function submitQuiz(){
+      let form=document.getElementById("quizForm");
+      let score=0,total=Object.keys(answers).length;
+
+      // reset styles
+      form.querySelectorAll("label").forEach(l=>{
+        l.classList.remove("correct","wrong");
+        let span=l.querySelector(".correct-answer");
+        if(span) span.remove();
+      });
+
+      for(let key in answers){
+        let selected=form.querySelector(`input[name="${key}"]:checked`);
+        let correctVal=answers[key];
+
+        if(selected){
+          if(selected.value===correctVal){
+            score++;
+            selected.parentElement.classList.add("correct");
+          } else {
+            selected.parentElement.classList.add("wrong");
+            // Show correct only if attempted & wrong
+            let correctOption=form.querySelector(`input[name="${key}"][value="${correctVal}"]`);
+            if(correctOption){
+              let span=document.createElement("span");
+              span.className="correct-answer";
+              span.textContent="✔ Correct";
+              correctOption.parentElement.appendChild(span);
+            }
+          }
+        }
+      }
+
+      document.getElementById("resultBox").innerHTML=
+        `You scored ${score}/${total} (${Math.round(score/total*100)}%)`;
+
+      // disable inputs & button
+      form.querySelectorAll("input[type=radio]").forEach(inp=>inp.disabled=true);
+      document.getElementById("submitBtn").disabled=true;
+      document.getElementById("submitBtn").style.background="#ccc";
+      document.getElementById("submitBtn").style.cursor="not-allowed";
+
+      // update backend
+      fetch("/update_progress",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({class:9,quiz:`${score}/${total}`})
+      });
+    }
+  </script>
+</body>
+</html>

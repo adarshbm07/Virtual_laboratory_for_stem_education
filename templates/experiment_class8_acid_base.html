@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Acids & Bases with Indicators — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/acid_base.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧪 Acids & Bases with Indicators</h1>
+    <p class="lead">Test acidic and basic solutions with litmus paper to observe color changes.</p>
+
+    <div class="stage">
+      <div class="solution" id="solution">💧</div>
+      <div class="litmus" id="litmus">🔵 Litmus</div>
+    </div>
+
+    <div class="controls">
+      <button id="acidBtn">Add Acid</button>
+      <button id="baseBtn">Add Base</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <p id="status">Choose acid or base to test with litmus.</p>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Select "Add Acid" to pour acid into the beaker.</li>
+        <li>Observe litmus turning 🔴 red.</li>
+        <li>Select "Add Base" to pour base into the beaker.</li>
+        <li>Observe litmus turning 🔵 blue.</li>
+        <li>Reset to repeat the test.</li>
+      </ol>
+    </div>
+
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a href="{{ url_for('static', filename='manuals/class8/acid_base.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/acid_base.js') }}"></script>
+</body>
+</html>

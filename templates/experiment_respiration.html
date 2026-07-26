@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Respiration in Germinating Seeds - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/respiration.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌱 Respiration in Germinating Seeds</h2>
+    <p>Click the flask to observe respiration and limewater reaction.</p>
+
+    <div class="experiment-container" onclick="startRespiration()">
+      <div class="flask">
+        <div class="seeds"></div>
+        <div id="bubbles"></div>
+      </div>
+      <div class="tube"></div>
+      <div id="limewater" class="limewater">Limewater</div>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Click the flask to start the experiment.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/respiration.js') }}"></script>
+</body>
+</html>

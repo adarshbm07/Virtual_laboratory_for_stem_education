@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solubility of Gases in Water — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_solubility_gas.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Solubility of Gases in Water</h1>
+    <p>Change temperature and observe how gas solubility varies in water.</p>
+
+    <div class="experiment">
+      <canvas id="gasCanvas" width="500" height="300"></canvas>
+    </div>
+
+    <div class="controls">
+      <label>Temperature (°C): <input type="range" id="tempInput" min="0" max="100" value="25"></label>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <p id="result"></p>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Adjust water temperature using the slider.</li>
+        <li>Observe bubbles representing dissolved gas.</li>
+        <li>Note how solubility decreases with increasing temperature.</li>
+        <li>Record observations.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_solubility_gas.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_solubility_gas.js') }}"></script>
+</body>
+</html>

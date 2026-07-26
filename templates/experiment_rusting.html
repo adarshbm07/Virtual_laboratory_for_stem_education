@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rusting of Iron - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/rusting.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚗ Rusting of Iron</h1>
+    <p>Click on each jar to observe the rusting process.</p>
+
+    <div class="jar-container">
+      <div class="jar" onclick="showResult('A')" id="jarA">
+        <p>Jar A: Dry Air</p>
+      </div>
+      <div class="jar" onclick="showResult('B')" id="jarB">
+        <p>Jar B: Tap Water</p>
+      </div>
+      <div class="jar" onclick="showResult('C')" id="jarC">
+        <p>Jar C: Salt Solution</p>
+      </div>
+      <div class="jar" onclick="showResult('D')" id="jarD">
+        <p>Jar D: Oil Coated</p>
+      </div>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Click a jar to see the result.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/rusting.js') }}"></script>
+</body>
+</html>

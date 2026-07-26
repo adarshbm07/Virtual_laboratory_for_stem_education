@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Conductors & Insulators — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_conductivity.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🔌 Conductors & Insulators</h1>
+  <p>Test different materials to check if they conduct electricity.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Select a material from the dropdown list.</li>
+        <li>Insert it into the circuit using the simulation.</li>
+        <li>Click “Test Material” to check conduction.</li>
+        <li>Observe the wire glowing for conductors.</li>
+        <li>Record your observation: Conductor or Insulator.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="conductivityCanvas" width="500" height="300"></canvas>
+
+      <div class="controls">
+        <label for="materialSelect">Choose Material:</label>
+        <select id="materialSelect">
+          <option value="copper">Copper</option>
+          <option value="wood">Wood</option>
+          <option value="aluminium">Aluminium</option>
+          <option value="plastic">Plastic</option>
+          <option value="iron">Iron</option>
+        </select>
+        <button id="testBtn">⚡ Test Material</button>
+        <button id="markBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <p id="result"></p>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_conductivity.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_conductivity.js') }}"></script>
+</body>
+</html>

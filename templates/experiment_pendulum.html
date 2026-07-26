@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Pendulum — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/pendulum.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⏳ Motion of a Simple Pendulum</h1>
+    <p class="intro">Observe how a pendulum oscillates and measure its oscillations.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>🔬 Steps to Perform:</h3>
+        <ol>
+          <li>Click on <b>Start Oscillation</b> to begin pendulum motion.</li>
+          <li>Observe the pendulum swinging left and right.</li>
+          <li>Each complete swing (left + right) is counted as <b>1 oscillation</b>.</li>
+          <li>Click <b>Stop</b> to pause the pendulum.</li>
+          <li>Record the number of oscillations and time taken.</li>
+        </ol>
+        <p><b>Note:</b> A simple pendulum is used to study time period and oscillatory motion.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="experiment">
+          <div class="stand">
+            <div class="rod"></div>
+            <div class="string" id="string">
+              <div class="bob" id="bob"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="startBtn">▶ Start Oscillation</button>
+          <button id="stopBtn">⏹ Stop</button>
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <!-- Manual Button (moved here) -->
+        <div class="manual-box">
+          <a class="manual-btn"
+             href="{{ url_for('static', filename='manuals/class7/pendulum.pdf') }}"
+             download>
+             📘 Download Manual (PDF)
+          </a>
+        </div>
+
+        <!-- Results -->
+        <div class="result">
+          <p><strong>Oscillations Counted:</strong> <span id="count">0</span></p>
+          <p id="status">📌 Status: Waiting to start...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/pendulum.js') }}"></script>
+</body>
+</html>

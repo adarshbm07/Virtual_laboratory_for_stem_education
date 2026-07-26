@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Chemistry - Reactions of Metals & Non-Metals</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_chem_metal_nonmetal_reactions.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>⚡ Reactions of Metals & Non-Metals</h2>
+    <p>Select a reaction type to observe what happens.</p>
+
+    <div class="controls">
+      <label for="reactionSelect">Choose Reaction:</label>
+      <select id="reactionSelect">
+        <option value="metalAcid">Metal + Acid</option>
+        <option value="metalSalt">Metal + Salt Solution</option>
+        <option value="nonmetalOxygen">Non-metal + Oxygen</option>
+      </select>
+      <button onclick="runReaction()">Run Experiment</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="reactionCanvas" width="650" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Select a reaction to see the effect...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_chem_metal_nonmetal_reactions.js') }}"></script>
+</body>
+</html>

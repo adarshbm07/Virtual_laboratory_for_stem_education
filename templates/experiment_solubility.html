@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solubility Test - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/solubility.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>💧 Solubility Test</h2>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps:</h3>
+        <ol>
+          <li>Drag any substance from the list.</li>
+          <li>Drop it into the water beaker.</li>
+          <li>Observe whether it dissolves or not.</li>
+          <li>Note the result shown below the beaker.</li>
+          <li>Repeat with other substances.</li>
+        </ol>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="beaker" id="beaker">
+          <img id="water" src="{{ url_for('static', filename='images/water.png') }}" alt="Beaker with Water">
+          <p id="result">Drop substance here</p>
+        </div>
+
+        <div class="substances">
+          <div class="substance" draggable="true" data-type="soluble">Salt 🧂</div>
+          <div class="substance" draggable="true" data-type="soluble">Sugar 🍬</div>
+          <div class="substance" draggable="true" data-type="soluble">Honey 🍯</div>
+          <div class="substance" draggable="true" data-type="soluble">Alcohol 🍸</div>
+          <div class="substance" draggable="true" data-type="soluble">Detergent 🧼</div>
+
+          <div class="substance" draggable="true" data-type="insoluble">Sand 🏖️</div>
+          <div class="substance" draggable="true" data-type="insoluble">Oil 🛢️</div>
+          <div class="substance" draggable="true" data-type="insoluble">Chalk Powder 🧱</div>
+          <div class="substance" draggable="true" data-type="insoluble">Rice 🍚</div>
+          <div class="substance" draggable="true" data-type="insoluble">Kerosene ⛽</div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="markCompleteBtn" disabled>Mark as Completed ✅</button>
+          <a href="{{ url_for('static', filename='manuals/class7/chemistry_solubility_manual_class7.pdf') }}" 
+             download class="manual-btn">📕 Download Manual</a>
+        </div>
+
+        <!-- Observation -->
+        <div class="observation">
+          <p><strong>Note:</strong> Soluble substances disappear in water, while insoluble ones remain visible or float.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/solubility.js') }}"></script>
+</body>
+</html>

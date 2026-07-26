@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7fbff;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+h2 {
+  margin-top: 0;
+  color: #0b66a3;
+}
+.controls {
+  margin: 15px 0;
+}
+select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+.experiment-box {
+  margin: 20px 0;
+  text-align: center;
+}
+.result-box {
+  background: #f9fcff;
+  padding: 12px;
+  border-left: 4px solid #0b66a3;
+  border-radius: 4px;
+}

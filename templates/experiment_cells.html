@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Onion & Cheek Cell Observation — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/cells.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔬 Onion Peel & Cheek Cell Observation</h1>
+    <p>Use the virtual microscope to observe onion and cheek cells.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>🔬 Steps</h3>
+        <ol>
+          <li>Click <b>Onion Peel Cell</b> to view plant cells under a microscope.</li>
+          <li>Click <b>Cheek Cell</b> to view animal cells.</li>
+          <li>Observe differences in structure (cell wall present only in onion).</li>
+          <li>Compare nucleus, cytoplasm, and cell boundaries.</li>
+          <li>Click <b>Mark as Completed</b> after observation.</li>
+        </ol>
+        <p><b>Observation:</b> Plant cells have a rigid cell wall, while animal cells do not.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="buttons">
+          <button onclick="showCell('onion')">🧅 Onion Peel Cell</button>
+          <button onclick="showCell('cheek')">🙂 Cheek Cell</button>
+        </div>
+
+        <div class="microscope">
+          <img id="cellImage" src="{{ url_for('static', filename='images/onion_cell.png') }}" alt="Cell Image">
+          <p id="label">Onion Peel Cell: Has cell wall, nucleus, cytoplasm.</p>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <!-- Status -->
+        <div class="status" id="status">Status: View at least one cell to enable completion.</div>
+      </div>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/cells.pdf') }}" download class="manual-btn">
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/cells.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+body{font-family:Arial, sans-serif;background:#0f1522;margin:0;padding:20px;color:#e8f0ff}
+.container{max-width:950px;margin:auto;background:#111a2b;padding:25px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+h1{color:#7ec8ff;margin-top:0}
+.stage{position:relative;height:260px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 60%, #1a2742, #0b1222);border-radius:12px;margin:20px 0}
+.tongs{position:absolute;top:60px;left:50%;transform:translateX(-50%);width:160px;height:16px;background:#999;border-radius:6px}
+.strip{position:absolute;top:90px;left:50%;transform:translateX(-50%);width:12px;height:110px;background:#cfd8e1;border:1px solid #9aa7b3;display:flex;align-items:center;justify-content:center;color:#222;font-weight:bold;border-radius:4px}
+.flash{position:absolute;top:40px;left:50%;transform:translateX(-50%);width:60px;height:60px;border-radius:50%;background:radial-gradient(circle, #ffffff, #f7f7f7 40%, rgba(255,255,255,.2) 60%, transparent 70%);opacity:0;box-shadow:0 0 30px 10px rgba(255,255,255,.5);transition:opacity .3s}
+.ash{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:120px;height:18px;background:#e9ecf3;border-radius:10px;opacity:0;transition:opacity .6s}
+.controls{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0 20px}
+.controls button{padding:10px 16px;border:none;background:#0b66a3;color:#fff;border-radius:8px;cursor:pointer}
+.controls button:hover{background:#094e7a}
+.status{background:#0e172b;border:1px solid #30435f;padding:12px;border-radius:8px;margin-bottom:14px}
+.note{background:#0e172b;border:1px solid #30435f;padding:14px;border-radius:8px}

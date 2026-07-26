@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Verify Angle Sum of a Quadrilateral</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_math_quad.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Verify Angle Sum of a Quadrilateral</h1>
+    <p>Drag the four vertices to change the shape. The page computes each interior angle and their sum (should be 360°).</p>
+
+    <div class="controls">
+      <button id="resetBtn" class="btn">Reset</button>
+      <label>Show diagonals <input type="checkbox" id="showDiag" checked></label>
+    </div>
+
+    <div class="viz">
+      <canvas id="quadCanvas" width="720" height="480"></canvas>
+    </div>
+
+    <div class="info">
+      <div>Angle A: <span id="aDeg">—</span>°</div>
+      <div>Angle B: <span id="bDeg">—</span>°</div>
+      <div>Angle C: <span id="cDeg">—</span>°</div>
+      <div>Angle D: <span id="dDeg">—</span>°</div>
+      <div class="sum">Sum: <span id="sumDeg">—</span>°</div>
+      <p id="obs" class="obs">Move points and watch the sum approach 360° for any simple quadrilateral.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_math_quad.js') }}"></script>
+</body>
+</html>

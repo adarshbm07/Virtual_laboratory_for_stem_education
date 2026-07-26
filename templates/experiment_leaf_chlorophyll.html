@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test for Chlorophyll in Leaves - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/leaf_chlorophyll.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌿 Test for Chlorophyll in Leaves</h2>
+    <p>Click each step to see the process:</p>
+
+    <div class="step-container">
+      <div class="step" onclick="showStep('boil_water')">
+        <div class="icon water"></div>
+        <p>Boil the Leaf in Water</p>
+      </div>
+      <div class="step" onclick="showStep('alcohol')">
+        <div class="icon alcohol"></div>
+        <p>Boil the Leaf in Alcohol</p>
+      </div>
+      <div class="step" onclick="showStep('iodine')">
+        <div class="icon iodine"></div>
+        <p>Add Iodine Solution</p>
+      </div>
+    </div>
+
+    <div id="experiment-box" class="experiment-box">
+      <div id="leaf" class="leaf"></div>
+      <p id="experiment-text">Click a step to observe what happens to the leaf.</p>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Click a step above to see the experiment.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/leaf_chlorophyll.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demonstration of Transpiration — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/transpiration.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Demonstration of Transpiration</h1>
+    <p>Observe how water droplets form on the polythene bag covering the leaves.</p>
+
+    <div class="setup">
+      <div class="plant">
+        <div class="stem"></div>
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+      </div>
+      <div class="bag" id="bag"></div>
+      <div class="droplets" id="droplets"></div>
+    </div>
+
+    <div class="controls">
+      <button id="coverBtn">🌿 Cover Plant with Bag</button>
+      <button id="waitBtn" disabled>⏳ Wait</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <p class="status" id="status">Status: Plant is uncovered.</p>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Take a healthy potted plant.</li>
+        <li>Cover its leaves with a polythene bag.</li>
+        <li>Keep the plant in sunlight for some time.</li>
+        <li>Observe water droplets inside the bag due to transpiration.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class8/transpiration.pdf') }}" download>📘 Download Manual (PDF)</a>
+  </div>
+  <script src="{{ url_for('static', filename='js/experiments/transpiration.js') }}"></script>
+</body>
+</html>

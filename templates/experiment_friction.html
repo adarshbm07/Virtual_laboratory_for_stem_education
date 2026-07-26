@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Friction on Different Surfaces — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/friction.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧲 Friction on Different Surfaces</h1>
+    <p>Test how different surfaces affect friction by clicking on them.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Select a surface from the grid.</li>
+          <li>Observe whether friction is low, medium, or high.</li>
+          <li>Compare results across different surfaces.</li>
+        </ol>
+        <p><b>Observation:</b> Smooth surfaces have less friction, while rough surfaces have more.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="surface-container">
+          <div class="surface glass" onclick="showFriction('glass')">🪟 Glass</div>
+          <div class="surface wood" onclick="showFriction('wood')">🪵 Wood</div>
+          <div class="surface carpet" onclick="showFriction('carpet')">🧶 Carpet</div>
+          <div class="surface sandpaper" onclick="showFriction('sandpaper')">📄 Sandpaper</div>
+          <div class="surface ice" onclick="showFriction('ice')">🧊 Ice</div>
+          <div class="surface marble" onclick="showFriction('marble')">🏛 Marble</div>
+          <div class="surface rubber" onclick="showFriction('rubber')">🛞 Rubber</div>
+          <div class="surface grass" onclick="showFriction('grass')">🌱 Grass</div>
+          <div class="surface concrete" onclick="showFriction('concrete')">🏗 Concrete</div>
+        </div>
+
+        <div id="outputBox" class="output">Select a surface above to view the friction level.</div>
+
+        <div class="controls">
+          <button id="markBtn" disabled>🎉 Mark as Completed</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manual Download -->
+    <div class="manual-download">
+      <h3>Manual:</h3>
+      <a class="download-btn" href="{{ url_for('static', filename='manuals/class8/friction.pdf') }}" download>
+        📘 Download Manual (PDF)
+      </a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/friction.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #f0f9ff, #cbebff);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+.experiment {
+    position: relative;
+    height: 250px;
+    margin: 20px auto;
+}
+
+.parallelogram, .rectangle {
+    width: 200px;
+    height: 120px;
+    margin: auto;
+    transition: all 1s ease;
+}
+
+.parallelogram {
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+    transform: skewX(-25deg);
+}
+
+.rectangle {
+    background: linear-gradient(135deg, #00b4d8, #90e0ef);
+    transform: skewX(0deg);
+}
+
+.hidden {
+    display: none;
+}
+
+.controls button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#cutBtn { background-color: #ff7b00; color: white; }
+#rearrangeBtn { background-color: #0077b6; color: white; }
+#markBtn { background-color: #00b300; color: white; }
+
+.controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.steps {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.steps li {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.manual-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.manual-link:hover {
+    background-color: #005f86;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Observation of Microorganisms - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/microorganisms.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔬 Observation of Microorganisms in Water</h2>
+    <p>Click the microscope to zoom in and observe microorganisms.</p>
+
+    <div class="microscope-container" onclick="showMicroorganisms()">
+      <div class="microscope">
+        <div class="tube"></div>
+        <div class="stand"></div>
+        <div class="base"></div>
+      </div>
+    </div>
+
+    <div class="slide-view" id="slide-view">
+      <div class="microbe"></div>
+      <div class="microbe"></div>
+      <div class="microbe"></div>
+      <div class="microbe"></div>
+      <div class="microbe"></div>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Click the microscope to start observing.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/microorganisms.js') }}"></script>
+</body>
+</html>

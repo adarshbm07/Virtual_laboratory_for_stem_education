@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Germination of Seeds — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/germination.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌱 Germination of Seeds</h1>
+    <p>Provide the right conditions (Water, Air, Warmth) and watch the seed sprout into a seedling.</p>
+
+    <!-- Experiment stage -->
+    <div class="stage">
+      <div class="soil"></div>
+      <div class="seed" id="seed">🌰</div>
+      <div class="sprout" id="sprout"></div>
+      <div class="leaves" id="leaves">🍃</div>
+    </div>
+
+    <!-- Control buttons -->
+    <div class="controls">
+      <button id="addWaterBtn">💧 Add Water</button>
+      <button id="giveAirBtn">🌬️ Provide Air</button>
+      <button id="warmBtn">☀️ Give Warmth</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <!-- Status -->
+    <p class="status" id="status">Status: Waiting for water, air, and warmth...</p>
+
+    <!-- Steps -->
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol>
+        <li>💧 Add water to activate enzymes inside the seed.</li>
+        <li>🌬️ Provide oxygen for respiration.</li>
+        <li>☀️ Give warmth to speed up growth.</li>
+        <li>🌱 Watch the seed sprout and grow leaves!</li>
+      </ol>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/germination.pdf') }}" download>
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/germination.js') }}"></script>
+</body>
+</html>

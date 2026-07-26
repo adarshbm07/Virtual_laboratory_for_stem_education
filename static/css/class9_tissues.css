@@ -1,0 +1,14 @@
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(to right,#fff3e0,#ffffff);text-align:center;margin:0;padding:0;}
+.container{max-width:800px;margin:40px auto;padding:30px;background:white;border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+h1{color:#fb8c00;}
+canvas{border:2px solid #fb8c00;border-radius:8px;margin-bottom:20px;background:linear-gradient(to top,#ffe0b2,#ffffff);}
+.controls button{margin:5px;padding:10px 20px;border:none;border-radius:8px;font-size:15px;color:white;cursor:pointer;transition:0.3s;box-shadow:0 3px 6px rgba(0,0,0,0.2);}
+#viewTissuesBtn{background:linear-gradient(to right,#fb8c00,#ffb74d);}
+#viewTissuesBtn:hover{transform:translateY(-2px);}
+#markBtn{background:linear-gradient(to right,#00b300,#66ff66);}
+#markBtn:disabled{opacity:0.5;cursor:not-allowed;}
+#markBtn:hover:not(:disabled){transform:translateY(-2px);}
+.steps{text-align:left;margin-top:20px;}
+.steps li{margin:8px 0;}
+.manual-link{display:inline-block;margin-top:15px;padding:10px 15px;background:linear-gradient(to right,#fb8c00,#ffb74d);color:white;text-decoration:none;border-radius:5px;font-weight:bold;transition:0.3s;}
+.manual-link:hover{background:linear-gradient(to right,#e65100,#fb8c00);transform:translateY(-2px);}

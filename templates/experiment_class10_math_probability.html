@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 10 Math - Experimental Probability (Coin/Dice)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_probability.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🎲 Experimental Probability — Coin & Dice</h2>
+    <p>Run trials and compare experimental frequencies with theoretical probabilities.</p>
+
+    <div class="panel">
+      <div class="controls">
+        <label>
+          Experiment:
+          <select id="mode" onchange="switchMode()">
+            <option value="coin">Coin (Heads/Tails)</option>
+            <option value="dice">Dice (1–6)</option>
+          </select>
+        </label>
+
+        <label>
+          Trials:
+          <input type="number" id="nTrials" min="1" max="100000" value="1" />
+        </label>
+
+        <button class="btn" onclick="runTrials(parseInt(document.getElementById('nTrials').value || 1, 10))">
+          ▶ Run
+        </button>
+        <button class="btn" onclick="runTrials(10)">+10</button>
+        <button class="btn" onclick="runTrials(100)">+100</button>
+        <button class="btn warn" onclick="resetAll()">↺ Reset</button>
+      </div>
+
+      <div class="live-box">
+        <div class="stat">
+          <div class="label">Total Trials</div>
+          <div id="totalTrials" class="value">0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Last Outcome</div>
+          <div id="lastOutcome" class="value">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Outcomes & Rel. Frequency</h3>
+        <div id="tableWrap"></div>
+      </div>
+
+      <div class="card">
+        <h3>Bar Chart (Experimental vs Theoretical)</h3>
+        <canvas id="chart" width="700" height="380"></canvas>
+      </div>
+    </div>
+
+    <div class="note">
+      <p><strong>Note:</strong> As the number of trials increases, experimental frequencies tend to the theoretical probabilities (Law of Large Numbers).</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_probability.js') }}"></script>
+</body>
+</html>

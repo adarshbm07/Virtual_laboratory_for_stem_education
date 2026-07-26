@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{font-family: "Segoe UI", Roboto, Arial; background:linear-gradient(180deg,#fff,#f7fbff);padding:28px;margin:0;color:#142}
+.container{max-width:980px;margin:0 auto;background:#fff;padding:20px;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,0.06)}
+h1{color:#0b66a3;margin:0}
+.lead{color:#556;margin-bottom:10px}
+.stage{display:flex;justify-content:center;margin:12px 0}
+.controls{margin-top:10px;display:flex;flex-direction:column;gap:10px}
+.controls label{display:flex;align-items:center;gap:12px}
+.info{display:flex;gap:20px;color:#556;margin-top:8px}
+.actions{display:flex;gap:12px;margin-top:14px;align-items:center}
+#markBtn{background:linear-gradient(90deg,#0b66a3,#48a9e6);color:#fff;border-radius:8px;padding:10px;border:none;cursor:pointer}
+.manual{display:inline-block;padding:10px 12px;background:#f1f7ff;border-radius:8px;color:#0b66a3;text-decoration:none;border:1px solid #e6f0fb}
+svg{max-width:100%}
+#plank{transform-origin:360px 128px; transition:transform .35s ease}
+#effort, #load { cursor:grab; transition:transform .25s }

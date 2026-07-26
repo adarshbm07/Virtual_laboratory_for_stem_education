@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 9 Chemistry - Reaction of Metals with Acids</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_metals_acids.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>⚡ Reaction of Metals with Acids</h2>
+    <p>Choose a metal and observe how it reacts with dilute HCl to release hydrogen gas.</p>
+
+    <div class="controls">
+      <label for="metalSelect">Select Metal: </label>
+      <select id="metalSelect" onchange="startReaction()">
+        <option value="">-- Choose --</option>
+        <option value="zinc">Zinc (Zn)</option>
+        <option value="iron">Iron (Fe)</option>
+        <option value="copper">Copper (Cu)</option>
+      </select>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="reactionCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Select a metal to see the reaction with dilute HCl.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_metals_acids.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  margin: 0;
+  padding: 40px 20px;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h2 {
+  color: #0b66a3;
+  margin-bottom: 10px;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+label {
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+input[type=range] {
+  width: 180px;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #0b66a3;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+input[type=range]::-webkit-slider-thumb:hover {
+  background: #094e7a;
+}
+
+.visual {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+svg {
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Triangle Styling */
+.triangle {
+  fill: rgba(33, 150, 243, 0.25);
+  stroke: #0b66a3;
+  stroke-width: 3;
+  stroke-dasharray: 2000;
+  stroke-dashoffset: 2000;
+  animation: draw 1s ease forwards;
+}
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+.text-label {
+  font-size: 14px;
+  fill: #444;
+  font-weight: bold;
+}

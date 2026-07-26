@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Convex Lens Experiment</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class9_convex.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🔍 Image Formation by Convex Lens</h1>
+  <p>Drag the slider to move the object and observe real image formation dynamically.</p>
+
+  <canvas id="lensCanvas" width="600" height="300"></canvas>
+
+  <div class="controls">
+    <label>Object Distance (cm):
+      <input type="range" id="objectDist" min="20" max="120" value="50">
+    </label>
+    <button id="observeBtn">👀 Observe Image</button>
+    <button id="markBtn">✅ Mark as Completed</button>
+  </div>
+
+  <div class="steps">
+    <h3>Steps:</h3>
+    <ol>
+      <li>Place the convex lens at the center of the canvas.</li>
+      <li>Adjust the object distance using the slider.</li>
+      <li>Observe rays passing through the lens converging to form a real image.</li>
+      <li>Notice image position and size change with object distance.</li>
+    </ol>
+  </div>
+
+  <h3>Manual:</h3>
+  <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_physics_convex.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_convex.js') }}"></script>
+</body>
+</html>

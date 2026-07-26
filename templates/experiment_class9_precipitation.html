@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Precipitation Reaction — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_precipitation.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧪 Precipitation Reaction (Realistic)</h1>
+    <p>Mix two ionic solutions to form a solid precipitate in a beaker.</p>
+
+    <div class="experiment">
+      <canvas id="precipitationCanvas" width="500" height="300"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="mixBtn">Mix Solutions</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Pour Solution A into the virtual beaker.</li>
+        <li>Pour Solution B slowly.</li>
+        <li>Observe precipitate forming at the bottom.</li>
+        <li>Record the reaction observation.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_precipitation.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_precipitation.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Angles on a Straight Line — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/straight_line_angles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📐 Angles on a Straight Line</h1>
+    <p>Use the simulation to verify that adjacent angles on a straight line sum up to 180°.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Observe the straight line and the two angles formed.</li>
+          <li>Click <b>Verify Sum</b> to reveal each angle one by one.</li>
+          <li>Watch how the two angles together form a straight angle.</li>
+          <li>Click <b>Mark as Completed</b> when you finish.</li>
+        </ol>
+        <p><b>Observation:</b> Adjacent angles on a straight line always add up to 180°.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="diagram-area">
+          <svg id="angleSVG" viewBox="0 0 400 250">
+            <!-- Base Line -->
+            <line x1="50" y1="200" x2="350" y2="200" stroke="#0b66a3" stroke-width="3"/>
+            
+            <!-- Rays forming angles -->
+            <line x1="200" y1="200" x2="120" y2="80" stroke="#f44336" stroke-width="3"/>
+            <line x1="200" y1="200" x2="280" y2="80" stroke="#4caf50" stroke-width="3"/>
+
+            <!-- Angle arcs -->
+            <path id="angle1" d="M200 200 A80 80 0 0 1 150 140" 
+                  stroke="#f44336" stroke-width="3" fill="none" opacity="0"/>
+            <path id="angle2" d="M200 200 A80 80 0 0 0 250 140" 
+                  stroke="#4caf50" stroke-width="3" fill="none" opacity="0"/>
+          </svg>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="verifyBtn">✅ Verify Sum</button>
+          <button id="markBtn" disabled>🎉 Mark as Completed</button>
+        </div>
+
+        <!-- Status -->
+        <div id="result" class="result-box">Click Verify to begin...</div>
+      </div>
+    </div>
+
+    <!-- Manual Download -->
+    <div class="manual-download">
+      <h3>Manual:</h3>
+      <a class="download-btn" href="{{ url_for('static', filename='manuals/class7/straight_line_angles.pdf') }}" download>
+        📘 Download Manual (PDF)
+      </a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/straight_line_angles.js') }}"></script>
+</body>
+</html>

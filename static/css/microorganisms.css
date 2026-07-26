@@ -1,0 +1,133 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #fefefe);
+  margin: 0;
+  padding: 40px 20px;
+  color: #222;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h2 {
+  color: #0b66a3;
+}
+
+.microscope-container {
+  margin: 30px auto;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+.microscope-container:hover {
+  transform: scale(1.05);
+}
+
+/* Microscope parts */
+.microscope {
+  position: relative;
+  width: 100px;
+  height: 180px;
+}
+
+.tube {
+  width: 30px;
+  height: 80px;
+  background: #2c3e50;
+  border-radius: 6px;
+  margin: auto;
+}
+
+.stand {
+  width: 60px;
+  height: 60px;
+  background: #34495e;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+.base {
+  width: 100px;
+  height: 20px;
+  background: #2c3e50;
+  border-radius: 5px;
+  margin: auto;
+}
+
+/* Slide view */
+.slide-view {
+  display: none;
+  margin: 30px auto;
+  width: 400px;
+  height: 250px;
+  border: 3px solid #0b66a3;
+  border-radius: 12px;
+  background: radial-gradient(circle, #d6f5f5, #aee7e7);
+  position: relative;
+  overflow: hidden;
+  transform: scale(0.5);   /* start small */
+  opacity: 0;
+  transition: transform 0.7s ease, opacity 0.7s ease;
+}
+
+/* When microscope clicked */
+.slide-view.active {
+  display: block;
+  transform: scale(1);   /* zoomed in */
+  opacity: 1;
+}
+
+/* Microbes */
+.microbe {
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(circle, #16a085, #0e6655);
+  border-radius: 50%;
+  position: absolute;
+  animation: swim 6s infinite linear;
+}
+
+.microbe:nth-child(2) {
+  background: radial-gradient(circle, #e74c3c, #922b21);
+  width: 25px;
+  height: 25px;
+  animation-duration: 7s;
+}
+
+.microbe:nth-child(3) {
+  background: radial-gradient(circle, #f1c40f, #9a7d0a);
+  width: 15px;
+  height: 15px;
+  animation-duration: 5s;
+}
+
+.microbe:nth-child(4) {
+  background: radial-gradient(circle, #8e44ad, #512e5f);
+  width: 22px;
+  height: 22px;
+  animation-duration: 8s;
+}
+
+.microbe:nth-child(5) {
+  background: radial-gradient(circle, #2980b9, #1b4f72);
+  width: 18px;
+  height: 18px;
+  animation-duration: 9s;
+}
+
+/* Swimming animation */
+@keyframes swim {
+  0%   { top: 10%; left: 5%; }
+  25%  { top: 40%; left: 80%; }
+  50%  { top: 80%; left: 60%; }
+  75%  { top: 30%; left: 20%; }
+  100% { top: 10%; left: 5%; }
+}

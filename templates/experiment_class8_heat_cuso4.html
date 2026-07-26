@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Effect of Heat on Hydrated Copper Sulphate — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/heat_cuso4.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Effect of Heat on Hydrated Copper Sulphate</h1>
+    <p class="lead">Heat the beaker containing copper sulphate crystals and observe the change in color.</p>
+
+    <!-- Experiment Stage -->
+    <div class="lab-setup">
+      <div class="burner">
+        <div class="flame" id="flame"></div>
+      </div>
+      <div class="stand">
+        <div class="beaker" id="beaker">
+          <div class="solution blue" id="solution"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="heatBtn">🔥 Heat Beaker</button>
+      <button id="addWaterBtn" disabled>💧 Add Water</button>
+    </div>
+
+    <p class="status" id="status">Status: Blue hydrated copper sulphate crystals ready for heating.</p>
+
+    <!-- Steps -->
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Place blue hydrated copper sulphate crystals in a beaker.</li>
+        <li>Heat the beaker over a burner → crystals lose water, turning white.</li>
+        <li>Add a few drops of water to the white powder.</li>
+        <li>Observe the blue color returning, showing hydration.</li>
+      </ol>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a href="{{ url_for('static', filename='manuals/class8/heat_cuso4.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/heat_cuso4.js') }}"></script>
+</body>
+</html>

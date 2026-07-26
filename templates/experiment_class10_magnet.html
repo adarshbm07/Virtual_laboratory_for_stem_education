@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magnetic Field Around a Current-Carrying Conductor — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_magnet.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧲 Magnetic Field Around a Current-Carrying Conductor</h1>
+    <p>Change the current direction and observe the magnetic field lines using the Right-Hand Thumb Rule.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps:</h3>
+        <ol>
+          <li>Set up a straight vertical conductor connected to a battery.</li>
+          <li>Pass current through the conductor.</li>
+          <li>Select current direction (Upward / Downward) using the control box.</li>
+          <li>Observe the magnetic field lines around the conductor.</li>
+          <li>Use the Right-Hand Thumb Rule to verify the direction.</li>
+          <li>Record observations.</li>
+        </ol>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="controls">
+          <label for="currentSelect">Current Direction:</label>
+          <select id="currentSelect" onchange="updateMagnet()">
+            <option value="up">Upward Current</option>
+            <option value="down">Downward Current</option>
+          </select>
+        </div>
+
+        <div class="experiment-box">
+          <canvas id="magnetCanvas" width="600" height="400"></canvas>
+        </div>
+
+        <div class="readouts">
+          <h3>Observation:</h3>
+          <p id="obsText">With upward current, magnetic field is anticlockwise (Right-hand thumb rule).</p>
+        </div>
+
+        <div class="controls">
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+      </div>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_magnet.pdf') }}" download>
+      📘 Download Manual
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_magnet.js') }}"></script>
+</body>
+</html>

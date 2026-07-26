@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Biology - Study of Stomata</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_bio_stomata.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌿 Study of Stomata (Leaf Peel under Microscope)</h2>
+    <p>Observe stomata structure on a leaf peel using a microscope simulation.</p>
+
+    <div class="controls">
+      <button onclick="showMicroscopeView()">View Under Microscope</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="stomataCanvas" width="600" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Click the button to see stomata under microscope...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_bio_stomata.js') }}"></script>
+</body>
+</html>

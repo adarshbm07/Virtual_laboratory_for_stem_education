@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Effect of Acids on Metals — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/acids_metals.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚗️ Effect of Acids on Metals</h1>
+    <p>Observe how acids react with metals to release hydrogen gas.</p>
+
+    <div class="setup">
+      <div class="testtube" id="tube">
+        <div class="liquid" id="acid"></div>
+        <div class="metal" id="metal">Zn</div>
+        <div class="bubbles" id="bubbles"></div>
+      </div>
+      <div class="cork">
+        <div class="delivery"></div>
+        <div class="soap" id="soap">🟦</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="addMetalBtn">➕ Add Zinc Granules</button>
+      <button id="addAcidBtn">🧪 Add Dil. HCl</button>
+      <button id="startBtn">▶️ Start Reaction</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <div class="status" id="status">Status: Add metal and acid.</div>
+
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol>
+        <li>Add zinc granules to the test tube.</li>
+        <li>Add dilute hydrochloric acid (HCl).</li>
+        <li>Start the reaction and observe bubbles (hydrogen gas).</li>
+        <li>Hydrogen gas can be tested with a pop sound (conceptual here).</li>
+      </ol>
+      <p><b>Reaction:</b> Zn + 2HCl → ZnCl₂ + H₂↑</p>
+      <p><b>Safety:</b> Perform under supervision; keep away from flame.</p>
+    </div>
+
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/acids_metals.pdf') }}" download>📘 Download Manual (PDF)</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/acids_metals.js') }}"></script>
+</body>
+</html>

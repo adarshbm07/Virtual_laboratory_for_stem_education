@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reflection of Light - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/reflection.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🪞 Reflection of Light</h1>
+    <p>Adjust the angle of incidence to see how the reflected ray changes.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps</h3>
+        <ol>
+          <li>Place a plane mirror vertically on the table.</li>
+          <li>Shine a ray of light towards the mirror at an angle of incidence.</li>
+          <li>Adjust the slider to change the angle of incidence.</li>
+          <li>Observe the reflected ray and verify the law of reflection.</li>
+        </ol>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <canvas id="mirrorCanvas" width="500" height="400"></canvas>
+
+        <div class="controls">
+          <label for="angleRange">
+            Angle of Incidence: <span id="angleDisplay">45</span>°
+          </label>
+          <input type="range" id="angleRange" min="0" max="90" value="45">
+        </div>
+
+        <div class="controls">
+          <button onclick="markExperimentComplete('reflection')" id="markReflectionBtn" disabled>
+            ✅ Mark as Complete
+          </button>
+          <a class="manual-btn" 
+             href="{{ url_for('static', filename='manuals/class7/physics_reflection_manual_class7.pdf') }}" 
+             download>
+            📘 Download Manual
+          </a>
+        </div>
+
+        <div class="note observation">
+          <p id="observation-text">
+            ❌ Adjust the slider to observe the law of reflection.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/reflection.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Living vs Non-Living — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/living_nonliving.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌍 Identify Living and Non-Living Things</h1>
+    <p>Classify the items correctly by clicking on them.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Click on any item in the list.</li>
+          <li>Read whether it is a <b>Living</b> or <b>Non-Living</b> thing.</li>
+          <li>Understand the difference: Living things grow, reproduce, and respond to stimuli. Non-living things do not.</li>
+          <li>Classify at least one item correctly.</li>
+          <li>Click <b>Mark as Completed</b> when done.</li>
+        </ol>
+        <p><b>Observation:</b> Living things show life processes, but non-living things do not.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="items">
+          <!-- Living -->
+          <button data-type="living">Dog 🐶</button>
+          <button data-type="living">Plant 🌿</button>
+          <button data-type="living">Human 👩</button>
+          <button data-type="living">Bird 🦅</button>
+          <button data-type="living">Fish 🐟</button>
+          <button data-type="living">Cat 🐱</button>
+
+          <!-- Non-Living -->
+          <button data-type="nonliving">Chair 🪑</button>
+          <button data-type="nonliving">Rock 🪨</button>
+          <button data-type="nonliving">Car 🚗</button>
+          <button data-type="nonliving">Mobile 📱</button>
+          <button data-type="nonliving">Ball ⚽</button>
+          <button data-type="nonliving">Book 📖</button>
+        </div>
+
+        <div id="result" class="result-box">Click an item to classify it...</div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="markBtn" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <!-- Status -->
+        <div class="status" id="status">Status: Classify at least one item to enable completion.</div>
+      </div>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/experiment_living_nonliving.pdf') }}" download class="manual-btn">
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/living_nonliving.js') }}"></script>
+</body>
+</html>

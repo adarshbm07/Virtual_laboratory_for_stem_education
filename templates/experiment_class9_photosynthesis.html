@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photosynthesis Test — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_photosynthesis.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🌿 Photosynthesis Test (Starch)</h1>
+  <p>Test for starch in a leaf using iodine solution.</p>
+
+  <div class="experiment">
+    <canvas id="photoCanvas" width="500" height="300"></canvas>
+  </div>
+
+  <div class="controls">
+    <button id="applyIodineBtn">Apply Iodine</button>
+    <button id="markBtn" disabled>✅ Mark as Completed</button>
+  </div>
+
+  <p id="result"></p>
+
+  <div class="steps">
+    <h3>Steps:</h3>
+    <ol>
+      <li>Take a leaf and boil in water.</li>
+      <li>Dip in alcohol to remove chlorophyll.</li>
+      <li>Place leaf on plate and apply iodine solution.</li>
+      <li>Observe blue-black color indicating starch presence.</li>
+    </ol>
+  </div>
+
+  <h3>Manual:</h3>
+  <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_photosynthesis.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_photosynthesis.js') }}"></script>
+</body>
+</html>

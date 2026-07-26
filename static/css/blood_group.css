@@ -1,0 +1,139 @@
+/* Blood group simulation styles */
+:root{
+  --bg:#f7fbff; --card:#fff; --accent:#0b66a3; --muted:#6b7c93; --green:#2ea44f; --danger:#d64545;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg,#f0f7ff 0%,var(--bg) 100%);
+  color:#123;
+  padding:20px;
+}
+
+.container{
+  max-width: 980px;
+  margin: 18px auto;
+  background: var(--card);
+  border-radius:12px;
+  padding:22px;
+  box-shadow:0 12px 30px rgba(10,30,60,0.08);
+}
+
+header h1{
+  color:var(--accent);
+  margin:0 0 6px;
+  font-size:1.6rem;
+}
+.lead{
+  margin:0 0 14px;
+  color:var(--muted);
+}
+
+/* Stage / microplate */
+.stage{display:flex;gap:20px;flex-wrap:wrap}
+.microplate{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  padding:12px;
+  border-radius:10px;
+  background: linear-gradient(180deg,#eef7ff, #ffffff);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+.well{
+  width:150px;
+  height:170px;
+  border-radius:12px;
+  background: linear-gradient(180deg,#ffffff,#f3f8ff);
+  border:1px solid rgba(11,102,163,0.08);
+  position:relative;
+  padding:10px;
+  text-align:center;
+  transition: transform 0.18s ease;
+}
+
+.well:hover{ transform: translateY(-4px); }
+
+.well-label{
+  font-weight:700;
+  color:var(--accent);
+  margin-bottom:10px;
+}
+
+.well-content{
+  width:90%;
+  height:90px;
+  margin:8px auto;
+  background: linear-gradient(180deg,#fff 0%, #fff 60%);
+  border-radius:8px;
+  border:1px dashed rgba(11,102,163,0.06);
+  position:relative;
+  overflow:hidden;
+}
+
+/* simulated blood drop */
+.blood-drop{
+  width:46px;height:46px;border-radius:50%;
+  background: radial-gradient(circle at 30% 30%, #ff7b7b,#c52b2b 60%);
+  position:absolute; left:50%; transform:translateX(-50%); bottom:10px;
+  box-shadow: 0 6px 18px rgba(197,43,43,0.2);
+  animation: bob 1.4s ease-in-out infinite;
+}
+@keyframes bob{0%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}100%{transform:translateX(-50%) translateY(0)}}
+
+/* clump (agglutination) */
+.clump {
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:70px;height:70px;border-radius:50%;
+  background: radial-gradient(circle at 25% 25%, #ffb3b3, #b20000 60%);
+  box-shadow: 0 6px 18px rgba(178,0,0,0.2);
+  opacity:0;
+  animation: formClump 0.8s forwards;
+}
+@keyframes formClump {
+  0% { transform: translate(-50%,-30%) scale(0.2); opacity:0; filter: blur(4px);}
+  60% { transform: translate(-50%,-55%) scale(1.05); opacity:1; filter: blur(0); }
+  100% { transform: translate(-50%,-50%) scale(1); opacity:1; filter:none; }
+}
+
+/* micro text results */
+.well-result{ margin-top:6px; height:18px; font-weight:600; color:var(--muted); font-size:0.92rem; }
+
+/* Controls */
+.controls{ display:flex; gap:8px; margin:16px 10px; flex-wrap:wrap; align-items:center; }
+.btn{
+  padding:10px 14px; border-radius:8px;
+  border:none; cursor:pointer; font-weight:600; color:#fff;
+  background:linear-gradient(180deg,var(--accent), #0a4f77);
+  box-shadow: 0 6px 18px rgba(11,102,163,0.18);
+}
+.btn:disabled{ opacity:0.6; background:#9fb6d0; cursor:not-allowed; box-shadow:none; color:#f5f7fa; }
+.btn.secondary{ background:linear-gradient(180deg,#6b8cbf,#2f5f8f); }
+.btn.tertiary{ background: linear-gradient(180deg,#9aaec6,#6b8cbf); font-weight:600; }
+.btn.primary{ background:linear-gradient(180deg,#2ea44f,#23803a); box-shadow:0 8px 28px rgba(46,164,79,0.18); }
+
+.results-area{ margin-top:10px; padding:12px; border-radius:8px; background:#fbfdff; }
+
+/* final result card */
+.final-result{
+  padding:18px; border-radius:10px;
+  background: linear-gradient(180deg,#ffffff,#f4fff4);
+  color:#18482f; font-weight:700; font-size:1.1rem; border:1px solid rgba(46,164,79,0.08);
+}
+
+/* safety and manual link */
+.safety{ margin-top:10px;color:#8a1d1d; font-size:0.95rem; }
+.manual-link{ display:inline-block; margin-top:10px; color:var(--accent); text-decoration:none; font-weight:600; }
+
+/* small responsive */
+@media (max-width:780px){
+  .microplate{ flex-direction:column; align-items:center; }
+  .well{ width:86%; }
+  .controls{ justify-content:center; }
+}

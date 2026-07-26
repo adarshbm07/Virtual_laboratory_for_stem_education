@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vegetative Propagation — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/vegetative.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌱 Vegetative Propagation in Plants</h1>
+    <p>Observe how a stem cutting can grow into a new plant through vegetative propagation.</p>
+
+    <!-- Experiment stage -->
+    <div class="stage">
+      <div class="pot">
+        <div class="soil"></div>
+        <div class="cutting" id="cutting">🌿</div>
+        <div class="roots" id="roots"></div>
+        <div class="leaves" id="leaves"></div>
+      </div>
+      <div id="waterDrops"></div>
+      <div id="sunRays"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="plantBtn">🌿 Plant Stem Cutting</button>
+      <button id="waterBtn" disabled>💧 Water the Plant</button>
+      <button id="sunBtn" disabled>☀️ Provide Sunlight</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <!-- Status -->
+    <p class="status" id="status">Status: Place a stem cutting in soil to start.</p>
+
+    <!-- Steps -->
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol>
+        <li>Take a healthy stem cutting and plant it in moist soil.</li>
+        <li>Water the soil to keep it moist.</li>
+        <li>Place the pot in sunlight.</li>
+        <li>Watch as roots and new leaves appear — the cutting grows into a new plant!</li>
+      </ol>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class8/vegetative.pdf') }}" download>
+      📘 Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/vegetative.js') }}"></script>
+</body>
+</html>

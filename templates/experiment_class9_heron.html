@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Area by Heron's Formula — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_heron.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📐 Area of Triangle by Heron's Formula</h1>
+    <p>Enter the sides of a triangle and see its shape along with area calculation.</p>
+
+    <canvas id="triangleCanvas" width="500" height="300"></canvas>
+
+    <div class="formula">
+      <h2>Formula:</h2>
+      <p>Area = √(s*(s-a)*(s-b)*(s-c)), where s = (a+b+c)/2</p>
+    </div>
+
+    <div class="controls">
+      <label>Side a: <input type="number" id="sideA" value="5"></label>
+      <label>Side b: <input type="number" id="sideB" value="6"></label>
+      <label>Side c: <input type="number" id="sideC" value="7"></label>
+      <button id="calcBtn">Calculate Area & Draw</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <p id="result"></p>
+
+    <div class="steps">
+      <h3>Step-by-Step Procedure:</h3>
+      <ol>
+        <li>Enter the sides of the triangle (a, b, c).</li>
+        <li>Calculate semi-perimeter s = (a+b+c)/2.</li>
+        <li>Compute area = √(s*(s-a)*(s-b)*(s-c)).</li>
+        <li>Observe the triangle shape and area displayed.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_heron.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_heron.js') }}"></script>
+</body>
+</html>

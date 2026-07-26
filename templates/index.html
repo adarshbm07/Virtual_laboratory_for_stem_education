@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #fdfcfb);
+      min-height: 100vh;
+      padding: 40px 20px;
+      color: #333;
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 50px 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      color: #0077b6;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #00b4d8;
+      padding-bottom: 15px;
+    }
+
+    p {
+      text-align: center;
+      font-size: 1.3rem;
+      margin-bottom: 40px;
+      color: #555;
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffffd9;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      padding: 30px 20px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h2 {
+      font-size: 1.6rem;
+      color: #0096c7;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #00b4d8, #90e0ef);
+      color: white;
+      padding: 12px 20px;
+      margin: 8px 6px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 180, 216, 0.4);
+    }
+
+    .progress {
+      background: #eee;
+      border-radius: 20px;
+      height: 18px;
+      margin-top: 20px;
+      overflow: hidden;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(to right, #00b4d8, #90e0ef);
+      width: 0%;
+      border-radius: 20px;
+      transition: width 0.8s ease-in-out;
+    }
+
+    .result {
+      margin-top: 12px;
+      font-size: 0.95rem;
+      color: #333;
+      font-weight: 500;
+    }
+
+    li {
+      list-style: none;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    li a {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #0077b6;
+      text-decoration: none;
+    }
+
+    li a:hover {
+      color: #0096c7;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .card h2 {
+        font-size: 1.4rem;
+      }
+
+      .btn {
+        font-size: 0.95rem;
+        padding: 10px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Welcome to V-LEARN LAB</h1>
+    <p>Choose your class, complete experiments, take quizzes, and track your progress!</p>
+
+    <div class="class-grid">
+
+      <!-- Class 7 -->
+      <div class="card">
+        <h2>Class 7</h2>
+        <a class="btn" href="/class/7">🔬 Experiments</a>
+        <a class="btn" href="/quiz/7">📝 Quiz</a>
+        <div class="progress">
+          <div class="progress-bar" id="progress7"></div>
+        </div>
+        <div class="result" id="result7">Progress: 0% | Quiz: Not Attempted</div>
+      </div>
+
+      <!-- Class 8 -->
+      <div class="card">
+        <h2>Class 8</h2>
+        <a class="btn" href="/class/8">🔬 Experiments</a>
+        <a class="btn" href="/quiz/8">📝 Quiz</a>
+        <div class="progress">
+          <div class="progress-bar" id="progress8"></div>
+        </div>
+        <div class="result" id="result8">Progress: 0% | Quiz: Not Attempted</div>
+      </div>
+
+      <!-- Class 9 -->
+      <div class="card">
+        <h2>Class 9</h2>
+        <a class="btn" href="/class/9">🔬 Experiments</a>
+        <a class="btn" href="/quiz/9">📝 Quiz</a>
+        <div class="progress">
+          <div class="progress-bar" id="progress9"></div>
+        </div>
+        <div class="result" id="result9">Progress: 0% | Quiz: Not Attempted</div>
+      </div>
+
+      <!-- Class 10 -->
+      <div class="card">
+        <h2>Class 10</h2>
+        <a class="btn" href="/class/10">🔬 Experiments</a>
+        <a class="btn" href="/quiz/10">📝 Quiz</a>
+        <div class="progress">
+          <div class="progress-bar" id="progress10"></div>
+        </div>
+        <div class="result" id="result10">Progress: 0% | Quiz: Not Attempted</div>
+      </div>
+
+      <li><a href="/progress">📊 Progress Report</a></li>
+    </div>
+  </div>
+
+  <script>
+    [7, 8, 9, 10].forEach(cls => {
+      fetch(`/progress/${cls}`)
+        .then(res => res.json())
+        .then(data => updateProgress(cls, data));
+    });
+
+    function updateProgress(cls, data) {
+      let percent = Math.round((data.completed / data.total) * 100);
+      document.getElementById(`progress${cls}`).style.width = percent + "%";
+      document.getElementById(`result${cls}`).textContent =
+        `Progress: ${percent}% | Quiz: ${data.quiz}`;
+    }
+  </script>
+</body>
+</html>

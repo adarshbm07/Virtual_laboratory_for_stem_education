@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 9 Physics - Refraction (Glass Slab)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_refraction.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔭 Verification of Laws of Refraction (Rectangular Slab)</h2>
+    <p>Drag the red incident ray. Change slab refractive index. Observe refracted and emergent rays.</p>
+
+    <div class="controls">
+      <label>Slab refractive index (n₂): <span id="nVal">1.50</span></label>
+      <input id="nSlider" type="range" min="1.00" max="2.50" step="0.01" value="1.50" oninput="updateN(this.value)">
+      <button onclick="resetRay()">Reset Ray</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="refractCanvas" width="760" height="420"></canvas>
+    </div>
+
+    <div class="result-box">
+      <p id="obsText">Move the incident ray. Snell's law: n₁ sin i = n₂ sin r (n₁ = 1.00 for air).</p>
+      <p id="anglesText"></p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_refraction.js') }}"></script>
+</body>
+</html>

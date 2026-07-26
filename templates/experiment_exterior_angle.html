@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exterior Angle Property — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/exterior_angle.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📐 Exterior Angle Property</h1>
+    <p>Follow the steps below to verify the exterior angle property of a triangle.</p>
+
+    <!-- Triangle diagram -->
+    <div class="experiment">
+      <canvas id="triangleCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <!-- Step-by-step guide -->
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol id="procedure">
+        <li>Draw a triangle ABC.</li>
+        <li>Extend side BC to form an exterior angle at C.</li>
+        <li>Measure ∠ACB (interior) and the exterior angle at C.</li>
+        <li>Measure ∠A and ∠B (opposite interior angles).</li>
+        <li>Verify: Exterior ∠ = ∠A + ∠B.</li>
+      </ol>
+    </div>
+
+    <div class="controls">
+      <button onclick="nextStep()">➡ Next Step</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/exterior_angle.pdf') }}" download>📘 Download Manual (PDF)</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/exterior_angle.js') }}"></script>
+</body>
+</html>

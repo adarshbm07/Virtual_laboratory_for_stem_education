@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mechanical Advantage of a Lever — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/simple_machine.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚖️ Mechanical Advantage of a Lever</h1>
+    <p class="lead">Move effort and load positions to see how mechanical advantage (MA) changes. The lever balances when Effort × EffortArm = Load × LoadArm.</p>
+
+    <div class="stage">
+      <svg id="leverSVG" viewBox="0 0 720 260" aria-label="lever simulation">
+        <!-- fulcrum -->
+        <polygon id="fulcrum" points="350,200 380,140 410,200" fill="#d0a143" />
+        <!-- plank -->
+        <rect id="plank" x="170" y="120" width="380" height="16" rx="8" fill="#6b4f3a" transform="rotate(0 360 128)"></rect>
+
+        <!-- effort -->
+        <g id="effortG">
+          <circle id="effort" cx="220" cy="112" r="18" fill="#48a9e6"></circle>
+          <text id="effortLabel" x="220" y="112" text-anchor="middle" dy=".35em" fill="#fff" font-weight="700">E</text>
+        </g>
+
+        <!-- load -->
+        <g id="loadG">
+          <rect id="load" x="470" y="90" width="36" height="36" rx="6" fill="#ff9db5"></rect>
+          <text id="loadLabel" x="488" y="114" text-anchor="middle" dy=".35em" fill="#fff" font-weight="700">L</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="controls">
+      <label>Effort (N): <input id="effortRange" type="range" min="1" max="50" value="10"></label>
+      <label>Effort arm (cm): <input id="effArm" type="range" min="5" max="180" value="140"></label>
+      <label>Load arm (cm): <input id="loadArm" type="range" min="5" max="180" value="60"></label>
+      <div class="info">
+        <div>Computed Load: <strong id="computedLoad">0</strong> N</div>
+        <div>Mechanical Advantage: <strong id="ma">0</strong></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h3>📝 Steps</h3>
+      <ol>
+        <li>Choose an effort (force) and set where you apply it (effort arm).</li>
+        <li>Choose the load arm (where the load sits).</li>
+        <li>The load the effort can lift is: load = effort × (effortArm / loadArm).</li>
+        <li>Mark the experiment as completed when done.</li>
+      </ol>
+    </div>
+
+    <div class="actions">
+      <button id="markBtn">✅ Mark as Completed</button>
+      <a class="manual" href="{{ url_for('static', filename='manuals/class8/simple_machine.pdf') }}" download>📘 Download Manual (PDF)</a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/simple_machine.js') }}"></script>
+</body>
+</html>

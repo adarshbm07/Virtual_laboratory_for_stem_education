@@ -1,0 +1,14 @@
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(to right,#e1f5fe,#ffffff);text-align:center;margin:0;padding:0;}
+.container{max-width:800px;margin:40px auto;padding:30px;background:white;border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+h1{color:#0288d1;}
+canvas{border:2px solid #0288d1;border-radius:8px;margin-bottom:20px;background:linear-gradient(to top,#b3e5fc,#ffffff);}
+.controls{margin:15px 0;}
+.controls button{margin:5px;padding:10px 20px;border:none;border-radius:8px;font-size:15px;color:white;cursor:pointer;transition:0.3s;}
+#drawPerp{background-color:#d32f2f;}
+#drawAngle{background-color:#1976d2;}
+#markBtn{background-color:#00b300;}
+#markBtn:disabled{opacity:0.5;cursor:not-allowed;}
+.steps{text-align:left;margin-top:20px;}
+.steps li{margin:8px 0;}
+.manual-link{display:inline-block;margin-top:15px;padding:10px 15px;background:linear-gradient(to right,#0288d1,#4fc3f7);color:white;text-decoration:none;border-radius:5px;font-weight:bold;}
+.manual-link:hover{background:linear-gradient(to right,#01579b,#0288d1);}

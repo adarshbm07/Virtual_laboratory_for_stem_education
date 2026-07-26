@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Quiz — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {font-family: Arial, sans-serif;background:#f4faff;margin:0;padding:20px;}
+    .wrap {max-width:900px;margin:auto;background:#fff;padding:25px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.1);}
+    h1 {text-align:center;color:#0b66a3;border-bottom:2px solid #0b66a3;padding-bottom:10px;}
+    .question {margin-bottom:20px;padding:15px;border:1px solid #ddd;border-radius:8px;background:#f9fcff;}
+    .question h3 {margin:0 0 10px;font-size:1.1rem;color:#222;}
+    label {display:block;padding:6px;margin:4px 0;cursor:pointer;border-radius:6px;transition:background 0.2s;}
+    label:hover {background:#eef6ff;}
+    button {display:block;margin:20px auto;padding:12px 25px;font-size:1rem;background:#0b66a3;color:#fff;border:none;border-radius:8px;cursor:pointer;transition:0.3s;}
+    button:hover {background:#094e7a;}
+    .result {text-align:center;font-size:1.2rem;margin-top:20px;font-weight:bold;}
+    .correct {background:#d4f7d4;}   /* ✅ green */
+    .wrong {background:#f9d6d5;}     /* ❌ red */
+    .correct-answer {font-weight:bold;color:green;margin-left:5px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Class 10 Quiz — V-LEARN LAB</h1>
+    <form id="quizForm">
+      <!-- Physics -->
+      <div class="question"><h3>1. White light splits into colors due to:</h3>
+        <label><input type="radio" name="q1" value="a"> Dispersion</label>
+        <label><input type="radio" name="q1" value="b"> Reflection</label>
+        <label><input type="radio" name="q1" value="c"> Refraction</label>
+        <label><input type="radio" name="q1" value="d"> Diffraction</label>
+      </div>
+      <div class="question"><h3>2. Ohm’s law states:</h3>
+        <label><input type="radio" name="q2" value="a"> V = IR</label>
+        <label><input type="radio" name="q2" value="b"> V=I/R</label>
+        <label><input type="radio" name="q2" value="c"> P=IV</label>
+        <label><input type="radio" name="q2" value="d"> E=mc²</label>
+      </div>
+      <div class="question"><h3>3. Magnetic field around bar magnet is shown using:</h3>
+        <label><input type="radio" name="q3" value="a"> Compass</label>
+        <label><input type="radio" name="q3" value="b"> Ruler</label>
+        <label><input type="radio" name="q3" value="c"> Spring</label>
+        <label><input type="radio" name="q3" value="d"> Thermometer</label>
+      </div>
+      <div class="question"><h3>4. Good conductor is:</h3>
+        <label><input type="radio" name="q4" value="a"> Copper</label>
+        <label><input type="radio" name="q4" value="b"> Rubber</label>
+        <label><input type="radio" name="q4" value="c"> Wood</label>
+        <label><input type="radio" name="q4" value="d"> Plastic</label>
+      </div>
+      <div class="question"><h3>5. SI unit of resistance:</h3>
+        <label><input type="radio" name="q5" value="a"> Ohm</label>
+        <label><input type="radio" name="q5" value="b"> Volt</label>
+        <label><input type="radio" name="q5" value="c"> Ampere</label>
+        <label><input type="radio" name="q5" value="d"> Watt</label>
+      </div>
+
+      <!-- Chemistry -->
+      <div class="question"><h3>6. Litmus is used as:</h3>
+        <label><input type="radio" name="q6" value="a"> Acid-base indicator</label>
+        <label><input type="radio" name="q6" value="b"> Fertilizer</label>
+        <label><input type="radio" name="q6" value="c"> Food color</label>
+        <label><input type="radio" name="q6" value="d"> Fuel</label>
+      </div>
+      <div class="question"><h3>7. Metal + non-metal gives:</h3>
+        <label><input type="radio" name="q7" value="a"> Ionic compound</label>
+        <label><input type="radio" name="q7" value="b"> Covalent</label>
+        <label><input type="radio" name="q7" value="c"> Gas</label>
+        <label><input type="radio" name="q7" value="d"> None</label>
+      </div>
+      <div class="question"><h3>8. Decomposition reaction needs:</h3>
+        <label><input type="radio" name="q8" value="a"> Heat</label>
+        <label><input type="radio" name="q8" value="b"> Cold</label>
+        <label><input type="radio" name="q8" value="c"> Magnet</label>
+        <label><input type="radio" name="q8" value="d"> None</label>
+      </div>
+      <div class="question"><h3>9. Soap is made by:</h3>
+        <label><input type="radio" name="q9" value="a"> Saponification</label>
+        <label><input type="radio" name="q9" value="b"> Neutralization</label>
+        <label><input type="radio" name="q9" value="c"> Rusting</label>
+        <label><input type="radio" name="q9" value="d"> Sublimation</label>
+      </div>
+      <div class="question"><h3>10. Acid + base gives:</h3>
+        <label><input type="radio" name="q10" value="a"> Salt + water</label>
+        <label><input type="radio" name="q10" value="b"> Gas</label>
+        <label><input type="radio" name="q10" value="c"> Metal</label>
+        <label><input type="radio" name="q10" value="d"> None</label>
+      </div>
+
+      <!-- Biology -->
+      <div class="question"><h3>11. Tiny pores in leaf:</h3>
+        <label><input type="radio" name="q11" value="a"> Stomata</label>
+        <label><input type="radio" name="q11" value="b"> Lenticels</label>
+        <label><input type="radio" name="q11" value="c"> Cuticle</label>
+        <label><input type="radio" name="q11" value="d"> Trichomes</label>
+      </div>
+      <div class="question"><h3>12. Energy in respiration is in form of:</h3>
+        <label><input type="radio" name="q12" value="a"> ATP</label>
+        <label><input type="radio" name="q12" value="b"> DNA</label>
+        <label><input type="radio" name="q12" value="c"> RNA</label>
+        <label><input type="radio" name="q12" value="d"> Protein</label>
+      </div>
+      <div class="question"><h3>13. Bending of plant towards light:</h3>
+        <label><input type="radio" name="q13" value="a"> Phototropism</label>
+        <label><input type="radio" name="q13" value="b"> Geotropism</label>
+        <label><input type="radio" name="q13" value="c"> Hydrotropism</label>
+        <label><input type="radio" name="q13" value="d"> Chemotropism</label>
+      </div>
+      <div class="question"><h3>14. Amoeba reproduces by:</h3>
+        <label><input type="radio" name="q14" value="a"> Binary fission</label>
+        <label><input type="radio" name="q14" value="b"> Budding</label>
+        <label><input type="radio" name="q14" value="c"> Sporulation</label>
+        <label><input type="radio" name="q14" value="d"> Fragmentation</label>
+      </div>
+      <div class="question"><h3>15. Respiration occurs in:</h3>
+        <label><input type="radio" name="q15" value="a"> Mitochondria</label>
+        <label><input type="radio" name="q15" value="b"> Nucleus</label>
+        <label><input type="radio" name="q15" value="c"> Ribosome</label>
+        <label><input type="radio" name="q15" value="d"> Cell wall</label>
+      </div>
+
+      <!-- Math -->
+      <div class="question"><h3>16. In right triangle, Pythagoras theorem:</h3>
+        <label><input type="radio" name="q16" value="a"> a²+b²=c²</label>
+        <label><input type="radio" name="q16" value="b"> a+b=c</label>
+        <label><input type="radio" name="q16" value="c"> a×b=c</label>
+        <label><input type="radio" name="q16" value="d"> a²-b²=c²</label>
+      </div>
+      <div class="question"><h3>17. Area of circle:</h3>
+        <label><input type="radio" name="q17" value="a"> πr²</label>
+        <label><input type="radio" name="q17" value="b"> 2πr</label>
+        <label><input type="radio" name="q17" value="c"> r²</label>
+        <label><input type="radio" name="q17" value="d"> πd</label>
+      </div>
+      <div class="question"><h3>18. Probability is always between:</h3>
+        <label><input type="radio" name="q18" value="a"> 0 and 1</label>
+        <label><input type="radio" name="q18" value="b"> 1 and 2</label>
+        <label><input type="radio" name="q18" value="c"> -1 and 1</label>
+        <label><input type="radio" name="q18" value="d"> Any number</label>
+      </div>
+      <div class="question"><h3>19. Two triangles are similar if:</h3>
+        <label><input type="radio" name="q19" value="a"> Corresponding angles equal</label>
+        <label><input type="radio" name="q19" value="b"> Sides unequal</label>
+        <label><input type="radio" name="q19" value="c"> Random</label>
+        <label><input type="radio" name="q19" value="d"> None</label>
+      </div>
+      <div class="question"><h3>20. Circumference of circle:</h3>
+        <label><input type="radio" name="q20" value="a"> 2πr</label>
+        <label><input type="radio" name="q20" value="b"> πr²</label>
+        <label><input type="radio" name="q20" value="c"> r²</label>
+        <label><input type="radio" name="q20" value="d"> πd²</label>
+      </div>
+
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+    <div class="result" id="resultBox"></div>
+  </div>
+
+  <script>
+    const answers = {
+      q1:"a",q2:"a",q3:"a",q4:"a",q5:"a",
+      q6:"a",q7:"a",q8:"a",q9:"a",q10:"a",
+      q11:"a",q12:"a",q13:"a",q14:"a",q15:"a",
+      q16:"a",q17:"a",q18:"a",q19:"a",q20:"a"
+    };
+
+    function submitQuiz(){
+      let form=document.getElementById("quizForm");
+      let score=0,total=Object.keys(answers).length;
+
+      // Reset styles before checking
+      form.querySelectorAll("label").forEach(l=>{
+        l.classList.remove("correct","wrong");
+        let span=l.querySelector(".correct-answer");
+        if(span) span.remove();
+      });
+
+      for(let key in answers){
+        let selected=form.querySelector(`input[name="${key}"]:checked`);
+        let correctVal=answers[key];
+
+        if(selected){
+          if(selected.value===correctVal){
+            score++;
+            selected.parentElement.classList.add("correct");
+          } else {
+            selected.parentElement.classList.add("wrong");
+            // Show correct option only if wrong & attempted
+            let correctOption=form.querySelector(`input[name="${key}"][value="${correctVal}"]`);
+            if(correctOption){
+              let span=document.createElement("span");
+              span.className="correct-answer";
+              span.textContent="✔ Correct";
+              correctOption.parentElement.appendChild(span);
+            }
+          }
+        }
+      }
+
+      document.getElementById("resultBox").innerHTML=
+        `You scored ${score}/${total} (${Math.round(score/total*100)}%)`;
+
+      // Disable radios and button
+      form.querySelectorAll("input[type=radio]").forEach(inp=>inp.disabled=true);
+      let btn=document.getElementById("submitBtn");
+      btn.disabled=true;
+      btn.style.background="#ccc";
+      btn.style.cursor="not-allowed";
+
+      // Update backend
+      fetch("/update_progress",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({class:10,quiz:`${score}/${total}`})
+      });
+    }
+  </script>
+</body>
+</html>

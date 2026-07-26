@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 9 Biology - Osmosis in Potato</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_osmosis.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🥔 Osmosis in Potato Experiment</h2>
+    <p>Change the surrounding solution to observe osmosis (water moving in or out of potato cells).</p>
+
+    <div class="controls">
+      <label for="solutionSelect">Select Solution:</label>
+      <select id="solutionSelect" onchange="updateOsmosis()">
+        <option value="water">Distilled Water (Hypotonic)</option>
+        <option value="salt">Concentrated Salt Solution (Hypertonic)</option>
+        <option value="sugar">Sugar Solution (Isotonic)</option>
+      </select>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="osmosisCanvas" width="400" height="300"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">In distilled water, the potato becomes turgid (swells).</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_osmosis.js') }}"></script>
+</body>
+</html>

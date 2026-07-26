@@ -1,0 +1,75 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to top, #d0f4f7, #ffffff);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #1b4965;
+    margin-bottom: 15px;
+}
+
+canvas {
+    border: 2px solid #1b4965;
+    margin-bottom: 20px;
+    background-color: #e0f7fa;
+}
+
+.controls input {
+    width: 60px;
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.controls button {
+    margin: 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#drawCube { background-color: #1b4965; color: white; }
+#calculateBtn { background-color: #007f5f; color: white; }
+#markBtn { background-color: #00b300; color: white; }
+
+#markBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.steps {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.steps li {
+    margin: 8px 0;
+}
+
+.manual-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #1b4965;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.manual-link:hover {
+    background-color: #0d2c3e;
+}

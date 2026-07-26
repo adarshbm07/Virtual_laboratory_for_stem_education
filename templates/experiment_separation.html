@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Separation of Mixtures - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/separation.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔍 Separation of Mixtures</h2>
+    <p>Click on a method to see an animated demonstration.</p>
+
+    <div class="method-container">
+      <div class="method" onclick="startSeparation('filtration')">
+        <div class="icon filter"></div>
+        <p>Filtration</p>
+      </div>
+      <div class="method" onclick="startSeparation('sedimentation')">
+        <div class="icon settle"></div>
+        <p>Sedimentation</p>
+      </div>
+      <div class="method" onclick="startSeparation('decantation')">
+        <div class="icon decant"></div>
+        <p>Decantation</p>
+      </div>
+    </div>
+
+    <div id="animation-box" class="animation-box">
+      <p id="animation-text">Click a method above to see the process.</p>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Choose a method to observe the separation process.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/separation.js') }}"></script>
+</body>
+</html>

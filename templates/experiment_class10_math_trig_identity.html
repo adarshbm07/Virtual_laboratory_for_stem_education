@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Verification of Trigonometric Identities — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_math.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>📐 Verification of Trigonometric Identities</h1>
+  <p>Explore and verify identities like sin²θ + cos²θ = 1 using an interactive unit circle.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Observe the unit circle on the canvas.</li>
+        <li>Use the slider to adjust angle θ.</li>
+        <li>Watch the sine and cosine projections move dynamically.</li>
+        <li>Check the values in the displayed table to verify the identity.</li>
+        <li>Mark as completed when done.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="trigCanvas" width="400" height="400"></canvas>
+      <input type="range" id="angleSlider" min="0" max="360" value="30">
+      <div class="controls">
+        <button id="startTrigBtn">▶ Start</button>
+        <button id="markTrigBtn" disabled>✅ Mark as Completed</button>
+      </div>
+      <p id="trigResult"></p>
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_trig_identity.pdf') }}" download>📘 Download Manual</a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_trig_identity.js') }}"></script>
+</body>
+</html>

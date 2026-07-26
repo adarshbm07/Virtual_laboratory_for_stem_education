@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Identification of Blood Groups (Demo) — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/blood_group.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🩸 Identification of Blood Groups — Simulation</h1>
+      <p class="lead">A safe classroom simulation that shows how anti-serum tests (Anti-A, Anti-B, Anti-D) identify blood groups.</p>
+    </header>
+
+    <main>
+      <section class="stage">
+        <div class="microplate">
+          <div class="well" id="wellA">
+            <div class="well-label">A</div>
+            <div class="well-content" id="contentA"></div>
+            <div class="well-result" id="resultA"></div>
+          </div>
+
+          <div class="well" id="wellB">
+            <div class="well-label">B</div>
+            <div class="well-content" id="contentB"></div>
+            <div class="well-result" id="resultB"></div>
+          </div>
+
+          <div class="well" id="wellD">
+            <div class="well-label">D (Rh)</div>
+            <div class="well-content" id="contentD"></div>
+            <div class="well-result" id="resultD"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="applySample" class="btn primary">Apply Blood Sample</button>
+          <button id="antiA" class="btn" disabled>🧪 Add Anti-A</button>
+          <button id="antiB" class="btn" disabled>🧪 Add Anti-B</button>
+          <button id="antiD" class="btn" disabled>🧪 Add Anti-D (Rh)</button>
+          <button id="identifyBtn" class="btn secondary" disabled>🔍 Identify Blood Group</button>
+        </div>
+
+        <div class="status" id="status">
+          <strong>Steps:</strong>
+          <ol>
+            <li>Click <em>Apply Blood Sample</em> to place the sample.</li>
+            <li>Add reagents (Anti-A, Anti-B, Anti-D) to the wells.</li>
+            <li>Observe the reaction: <em>Agglutination</em> (clumping) indicates presence of that antigen.</li>
+            <li>Click <em>Identify Blood Group</em> to get the final result.</li>
+          </ol>
+        </div>
+
+      </section>
+
+      <section class="results-area">
+        <div id="finalResult" class="final-result">Result will appear here after identification.</div>
+
+        <div class="actions">
+          <button id="revealBtn" class="btn tertiary">Reveal Sample (teacher)</button>
+          <button id="resetBtn" class="btn tertiary">Reset</button>
+          <button id="markBtn" class="btn primary" disabled>✅ Mark as Completed</button>
+        </div>
+
+        <p class="safety">⚠️ <strong>Note:</strong> This is a simulation for classroom learning. Do not perform real blood tests unless under trained supervision with proper safety and approvals.</p>
+
+        <h3>Manual:</h3>
+        <a href="{{ url_for('static', filename='manuals/class8/blood_group_demo.pdf') }}" download class="manual-link">📘 Download Manual (PDF)</a>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/blood_group.js') }}"></script>
+</body>
+</html>

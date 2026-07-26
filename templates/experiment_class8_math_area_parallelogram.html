@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Area of Parallelogram — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/area_parallelogram.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📐 Area of Parallelogram by Paper Cutting</h1>
+    <p>Cut a triangle from the parallelogram and rearrange it to form a rectangle.</p>
+
+    <div class="experiment">
+      <div class="parallelogram" id="parallelogram"></div>
+      <div class="rectangle hidden" id="rectangle"></div>
+    </div>
+
+    <div class="controls">
+      <button id="cutBtn">✂️ Cut Triangle</button>
+      <button id="rearrangeBtn" disabled>↔️ Rearrange</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol id="stepsList">
+        <li>Observe the parallelogram.</li>
+        <li>Cut a right triangle from one side.</li>
+        <li>Move the triangle to the opposite side.</li>
+        <li>The shape becomes a rectangle → area = base × height.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class8/math_area_parallelogram.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/area_parallelogram.js') }}"></script>
+</body>
+</html>

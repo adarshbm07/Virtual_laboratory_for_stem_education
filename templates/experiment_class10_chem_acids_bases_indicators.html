@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Chemistry - Acids & Bases on Indicators</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_chem_acids_bases_indicators.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>⚗️ Action of Acids & Bases on Indicators</h2>
+    <p>Select an indicator and solution (acid/base) to observe the color change.</p>
+
+    <div class="controls">
+      <label for="indicatorSelect">Choose Indicator:</label>
+      <select id="indicatorSelect">
+        <option value="litmus">Litmus</option>
+        <option value="methylOrange">Methyl Orange</option>
+        <option value="phenolphthalein">Phenolphthalein</option>
+      </select>
+
+      <label for="solutionSelect">Choose Solution:</label>
+      <select id="solutionSelect">
+        <option value="acid">Acid</option>
+        <option value="base">Base</option>
+      </select>
+
+      <button onclick="showReaction()">Test</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="indicatorCanvas" width="600" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Choose indicator & solution to test...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_chem_acids_bases_indicators.js') }}"></script>
+</body>
+</html>

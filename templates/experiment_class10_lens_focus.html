@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Focal Length of Convex Lens — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_lens_focus.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🔬 Focal Length of Convex Lens</h1>
+  <p>Switch between realistic simulation and theoretical ray diagram.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Place a convex lens vertically on the stand.</li>
+        <li>Place the object (candle/arrow) at a known distance from the lens.</li>
+        <li>Adjust the distance and observe the image on the other side.</li>
+        <li>Note the image distance (v) and apply lens formula.</li>
+        <li>Switch to theory mode to verify ray diagram.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation -->
+    <div class="simulation">
+      <canvas id="lensCanvas" width="700" height="300"></canvas>
+      <div class="readouts">
+        <div>Object Distance (u): <span id="objDistanceDisplay">20</span> cm</div>
+        <div>Image Distance (v): <span id="imgDistanceDisplay">0</span> cm</div>
+        <div>Focal Length (f): <span id="focalLengthDisplay">10</span> cm</div>
+      </div>
+      <div class="controls">
+        <label>Object Distance (cm): 
+          <input type="range" id="objDistance" min="15" max="60" value="20">
+        </label>
+        <button id="modeBtn">📐 Switch to Theory Mode</button>
+        <button id="markBtn" disabled>✅ Mark as Completed</button>
+      </div>
+    </div>
+  </div>
+
+  <h3>Manual:</h3>
+  <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_lens_focus.pdf') }}" download>
+    📘 Download Manual
+  </a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_lens_focus.js') }}"></script>
+</body>
+</html>

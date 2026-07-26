@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Class 9 Biology - Respiration in Germinating Seeds</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_biology_respiration_seeds.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌱 Respiration in Germinating Seeds (CO₂ Test)</h2>
+    <p>Start the experiment to see CO₂ absorption by KOH and the resulting water rise in the manometer of Flask A.</p>
+
+    <div class="controls">
+      <div class="row">
+        <button id="startBtn" class="btn">Start</button>
+        <button id="pauseBtn" class="btn">Pause</button>
+        <button id="resetBtn" class="btn btn-light">Reset</button>
+        <label class="slider">
+          Temperature: <span id="tempVal">25°C</span>
+          <input type="range" id="tempSlider" min="15" max="40" step="1" value="25">
+        </label>
+        <label class="slider">
+          Seed Activity: <span id="rateVal">Medium</span>
+          <input type="range" id="rateSlider" min="1" max="3" step="1" value="2">
+        </label>
+      </div>
+      <div class="legend">
+        <span><i class="i-flask"></i> Conical Flask</span>
+        <span><i class="i-koh"></i> KOH (absorbs CO₂)</span>
+        <span><i class="i-seeds"></i> Seeds</span>
+        <span><i class="i-water"></i> Water in Manometer</span>
+      </div>
+    </div>
+
+    <div class="viz">
+      <canvas id="respCanvas" width="980" height="460"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">
+        Initially, both manometer levels are equal. In Flask A (germinating seeds), CO₂ is produced and absorbed by KOH → pressure falls → water level rises. Flask B (boiled seeds): no change.
+      </p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_biology_respiration_seeds.js') }}"></script>
+</body>
+</html>

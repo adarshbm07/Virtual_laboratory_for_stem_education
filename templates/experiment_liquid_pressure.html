@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pressure Exerted by Liquids — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/liquid_pressure.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💧 Pressure Exerted by Liquids</h1>
+    <p style="text-align:center; color:#444;">Observe how water pressure increases with depth in a container.</p>
+
+    <div class="experiment-layout">
+      <!-- LEFT: Steps -->
+      <div class="steps">
+        <h3>🔬 Steps to Perform:</h3>
+        <ol>
+          <li>Click <b>Fill Water</b> to fill the tank.</li>
+          <li>Observe water jets from the holes at different heights.</li>
+          <li>The lowest hole has the strongest jet (highest pressure).</li>
+          <li>Click <b>Empty Tank</b> to reset and try again.</li>
+        </ol>
+        <p><b>Note:</b> Liquid pressure increases with depth.</p>
+      </div>
+
+      <!-- RIGHT: Simulation -->
+      <div class="simulation">
+        <div class="experiment">
+          <!-- Tank contains holes AND stream elements (so streams follow the tank's position) -->
+          <div class="tank" id="tank">
+            <div class="hole hole1"></div>
+            <div class="hole hole2"></div>
+            <div class="hole hole3"></div>
+
+            <!-- streams are inside the tank so they position relative to it -->
+            <div class="stream" id="stream1"></div>
+            <div class="stream" id="stream2"></div>
+            <div class="stream" id="stream3"></div>
+          </div>
+        </div>
+
+        <!-- Controls (aligned to right) -->
+        <div class="controls">
+          <button id="fillBtn">💦 Fill Water</button>
+          <button id="emptyBtn">⬇ Empty Tank</button>
+          <button id="markBtn">✅ Mark as Completed</button>
+          <a class="manual-btn"
+             href="{{ url_for('static', filename='manuals/class7/liquid_pressure.pdf') }}"
+             download>📘 Download Manual</a>
+        </div>
+
+        <!-- Observation (aligned to right) -->
+        <div class="observation">
+          <p id="status">📌 Status: Waiting to start...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/liquid_pressure.js') }}"></script>
+</body>
+</html>

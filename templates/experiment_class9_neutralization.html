@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neutralization Reaction — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_neutralization.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>⚗️ Neutralization Reaction (Interactive)</h1>
+    <p>Mix an acid and a base and observe the pH color change dynamically.</p>
+
+    <div class="experiment">
+      <canvas id="neutralizationCanvas" width="500" height="300"></canvas>
+    </div>
+
+    <div class="controls">
+      <label>Acid Volume (ml): 
+        <input type="number" id="acidVolume" value="10" min="0" max="50">
+      </label>
+      <label>Base Volume (ml): 
+        <input type="number" id="baseVolume" value="10" min="0" max="50">
+      </label>
+      <button id="mixBtn">🧪 Mix Solutions</button>
+      <button id="markBtn" disabled>✅ Mark as Completed</button>
+    </div>
+
+    <p id="result"></p>
+
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Pour acid into the beaker.</li>
+        <li>Add base gradually and watch the color change.</li>
+        <li>Observe the gradual neutralization reaction.</li>
+        <li>Record the final pH color and total volume required for neutralization.</li>
+      </ol>
+    </div>
+
+    <h3>Manual:</h3>
+    <a class="manual-link" href="{{ url_for('static', filename='manuals/class9_neutralization.pdf') }}" download>📘 Download Manual</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_neutralization.js') }}"></script>
+</body>
+</html>

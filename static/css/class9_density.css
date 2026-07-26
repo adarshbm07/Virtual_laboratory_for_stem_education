@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #e8f5e9, #ffffff);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 { color: #388e3c; }
+
+canvas {
+    border: 2px solid #388e3c;
+    margin-bottom: 20px;
+    background-color: #c8e6c9;
+}
+
+.controls label { margin: 0 10px; }
+.controls input { width: 60px; padding: 5px; }
+
+.controls button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+#calculateBtn { background-color: #388e3c; }
+#markBtn { background-color: #00b300; }
+#markBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.steps { text-align: left; margin-top: 20px; }
+.steps li { margin: 8px 0; }
+
+.manual-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #388e3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.manual-link:hover { background-color: #2e7d32; }

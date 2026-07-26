@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Burning of Magnesium Ribbon — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/magnesium_burning.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>✨ Burning of Magnesium Ribbon</h1>
+    <p>Watch the intense white flame and formation of white ash (magnesium oxide).</p>
+
+    <div class="stage">
+      <div class="tongs"></div>
+      <div class="strip" id="strip">Mg</div>
+      <div class="flash" id="flash"></div>
+      <div class="ash" id="ash"></div>
+    </div>
+
+    <div class="controls">
+      <button id="cleanBtn">🧽 Clean Ribbon</button>
+      <button id="igniteBtn">🔥 Ignite</button>
+      <button id="markBtn">✅ Mark as Completed</button>
+    </div>
+
+    <div class="status" id="status">Status: Clean oxide layer before ignition.</div>
+
+    <div class="note">
+      <h3>🔬 Steps</h3>
+      <ol>
+        <li>Clean the magnesium ribbon to remove the oxide layer.</li>
+        <li>Ignite the ribbon — observe the bright white flame.</li>
+        <li>White ash (MgO) is formed after burning.</li>
+      </ol>
+      <p><b>Reaction:</b> 2Mg + O₂ → 2MgO</p>
+      <p><b>Safety:</b> Do not stare at the flame directly; wear eye protection.</p>
+    </div>
+
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/magnesium_burning.pdf') }}" download>📘 Download Manual (PDF)</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/magnesium_burning.js') }}"></script>
+</body>
+</html>

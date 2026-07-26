@@ -1,0 +1,71 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffefba, #ffffff);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #ff6f61;
+    margin-bottom: 15px;
+}
+
+canvas {
+    border: 2px solid #ff6f61;
+    background-color: #fff3e0;
+    margin-bottom: 20px;
+}
+
+.controls button {
+    margin: 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#draw30 { background-color: #f77f00; color: white; }
+#draw45 { background-color: #fcbf49; color: white; }
+#draw60 { background-color: #e07a5f; color: white; }
+#draw90 { background-color: #3d405b; color: white; }
+#markBtn { background-color: #00b300; color: white; }
+
+.controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.steps {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.steps li {
+    margin: 8px 0;
+}
+
+.manual-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #ff6f61;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.manual-link:hover {
+    background-color: #d9534f;
+}

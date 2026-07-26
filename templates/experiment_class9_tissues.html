@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Study of Plant Tissues — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class9_tissues.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>🧫 Study of Plant Tissues (Realistic)</h1>
+<p>Observe different plant tissues under a microscope simulation.</p>
+
+<div class="experiment">
+<canvas id="tissueCanvas" width="500" height="300"></canvas>
+</div>
+
+<div class="controls">
+<button id="viewTissuesBtn">🔬 View Tissues</button>
+<button id="markBtn" disabled>✅ Mark as Completed</button>
+</div>
+
+<div class="steps">
+<h3>Steps:</h3>
+<ol>
+<li>Prepare a thin section of plant stem or leaf.</li>
+<li>Place under the microscope simulation.</li>
+<li>Observe tissue types: parenchyma, collenchyma, sclerenchyma.</li>
+<li>Note the cell shapes, size, and arrangement.</li>
+</ol>
+</div>
+
+<h3>Manual:</h3>
+<a class="manual-link" href="{{ url_for('static', filename='manuals/class9_tissues.pdf') }}" download>📘 Download Manual</a>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class9_tissues.js') }}"></script>
+</body>
+</html>

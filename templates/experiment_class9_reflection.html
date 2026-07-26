@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 9 Physics - Reflection of Light</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class9_reflection.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔦 Verification of Laws of Reflection</h2>
+    <p>Drag the red incident ray. Observe that angle of incidence = angle of reflection.</p>
+
+    <div class="experiment-box">
+      <canvas id="reflectionCanvas" width="600" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Move the incident ray to see results...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class9_reflection.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f9ff;
+  color: #111;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #0b66a3;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+.experiment-box {
+  border: 1px solid #ccc;
+  background: #eef7ff;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.result-box {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f0f7f0;
+  border-left: 4px solid #0b8e2f;
+  border-radius: 6px;
+}

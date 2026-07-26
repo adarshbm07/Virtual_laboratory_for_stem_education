@@ -1,0 +1,43 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profile {
+  width: 250px;
+  margin: 20px auto;
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.layer {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+  transition: opacity 1s ease;
+}
+
+.topsoil { background: #3e8e41; }
+.subsoil { background: #8b5a2b; opacity: 0; }
+.parent { background: #a0522d; opacity: 0; }
+.bedrock { background: #4b3621; opacity: 0; }
+
+.controls button {
+  margin: 10px;
+  padding: 10px 15px;
+  background: #0b66a3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

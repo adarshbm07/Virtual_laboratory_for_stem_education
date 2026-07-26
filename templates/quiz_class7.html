@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 7 Quiz — V-LEARN LAB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4faff;
+      margin: 0;
+      padding: 20px;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #0b66a3;
+      border-bottom: 2px solid #0b66a3;
+      padding-bottom: 10px;
+    }
+    .question {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #f9fcff;
+    }
+    .question h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+      color: #222;
+    }
+    label {
+      display: block;
+      padding: 6px;
+      margin: 4px 0;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+    input[type="radio"] {
+      margin-right: 8px;
+    }
+    label:hover { background: #eef6ff; }
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 12px 25px;
+      font-size: 1rem;
+      background: #0b66a3;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { background: #094e7a; }
+    .result {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    /* ✅ Highlighting */
+    .correct { background: #d4f7d4; }   /* light green */
+    .wrong { background: #f9d6d5; }     /* light red */
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Class 7 Quiz — V-LEARN LAB</h1>
+    <form id="quizForm">
+
+      <!-- Example Questions -->
+      <div class="question">
+        <h3>1. Which effect of current is used in an electric bulb?</h3>
+        <label><input type="radio" name="q1" value="a"> Magnetic Effect</label>
+        <label><input type="radio" name="q1" value="b"> Heating Effect</label>
+        <label><input type="radio" name="q1" value="c"> Chemical Effect</label>
+        <label><input type="radio" name="q1" value="d"> None of these</label>
+      </div>
+
+      <div class="question">
+        <h3>2. Which surface reflects light best?</h3>
+        <label><input type="radio" name="q2" value="a"> Rough wall</label>
+        <label><input type="radio" name="q2" value="b"> Black cloth</label>
+        <label><input type="radio" name="q2" value="c"> Plane mirror</label>
+        <label><input type="radio" name="q2" value="d"> Wooden table</label>
+      </div>
+
+      <div class="question">
+        <h3>3. Which of the following is a conductor?</h3>
+        <label><input type="radio" name="q3" value="a"> Plastic</label>
+        <label><input type="radio" name="q3" value="b"> Rubber</label>
+        <label><input type="radio" name="q3" value="c"> Copper</label>
+        <label><input type="radio" name="q3" value="d"> Wood</label>
+      </div>
+
+      <div class="question">
+        <h3>4. The angle of incidence equals the angle of reflection in:</h3>
+        <label><input type="radio" name="q4" value="a"> Laws of Refraction</label>
+        <label><input type="radio" name="q4" value="b"> Laws of Reflection</label>
+        <label><input type="radio" name="q4" value="c"> Magnetic Effect</label>
+        <label><input type="radio" name="q4" value="d"> Diffusion</label>
+      </div>
+
+      <div class="question">
+        <h3>5. Which device works on the heating effect of current?</h3>
+        <label><input type="radio" name="q5" value="a"> Fan</label>
+        <label><input type="radio" name="q5" value="b"> Heater</label>
+        <label><input type="radio" name="q5" value="c"> Loudspeaker</label>
+        <label><input type="radio" name="q5" value="d"> Torch</label>
+      </div>
+
+
+      <!-- ✅ Chemistry -->
+      <div class="question">
+        <h3>6. Which of these is soluble in water?</h3>
+        <label><input type="radio" name="q6" value="a"> Sand</label>
+        <label><input type="radio" name="q6" value="b"> Salt</label>
+        <label><input type="radio" name="q6" value="c"> Oil</label>
+        <label><input type="radio" name="q6" value="d"> Kerosene</label>
+      </div>
+
+      <div class="question">
+        <h3>7. Rusting is a:</h3>
+        <label><input type="radio" name="q7" value="a"> Physical Change</label>
+        <label><input type="radio" name="q7" value="b"> Chemical Change</label>
+        <label><input type="radio" name="q7" value="c"> Temporary Change</label>
+        <label><input type="radio" name="q7" value="d"> None of these</label>
+      </div>
+
+      <div class="question">
+        <h3>8. Which gas supports burning?</h3>
+        <label><input type="radio" name="q8" value="a"> Carbon dioxide</label>
+        <label><input type="radio" name="q8" value="b"> Oxygen</label>
+        <label><input type="radio" name="q8" value="c"> Nitrogen</label>
+        <label><input type="radio" name="q8" value="d"> Hydrogen</label>
+      </div>
+
+      <div class="question">
+        <h3>9. Dissolving sugar in water is a:</h3>
+        <label><input type="radio" name="q9" value="a"> Physical Change</label>
+        <label><input type="radio" name="q9" value="b"> Chemical Change</label>
+        <label><input type="radio" name="q9" value="c"> Both</label>
+        <label><input type="radio" name="q9" value="d"> None</label>
+      </div>
+
+      <div class="question">
+        <h3>10. Burning of paper is:</h3>
+        <label><input type="radio" name="q10" value="a"> Physical Change</label>
+        <label><input type="radio" name="q10" value="b"> Chemical Change</label>
+        <label><input type="radio" name="q10" value="c"> Reversible</label>
+        <label><input type="radio" name="q10" value="d"> None</label>
+      </div>
+
+
+      <!-- ✅ Biology -->
+      <div class="question">
+        <h3>11. The green part of a plant that makes food is:</h3>
+        <label><input type="radio" name="q11" value="a"> Root</label>
+        <label><input type="radio" name="q11" value="b"> Leaf</label>
+        <label><input type="radio" name="q11" value="c"> Stem</label>
+        <label><input type="radio" name="q11" value="d"> Flower</label>
+      </div>
+
+      <div class="question">
+        <h3>12. The basic unit of life is:</h3>
+        <label><input type="radio" name="q12" value="a"> Atom</label>
+        <label><input type="radio" name="q12" value="b"> Cell</label>
+        <label><input type="radio" name="q12" value="c"> Tissue</label>
+        <label><input type="radio" name="q12" value="d"> Organ</label>
+      </div>
+
+      <div class="question">
+        <h3>13. Which of these is non-living?</h3>
+        <label><input type="radio" name="q13" value="a"> Cat</label>
+        <label><input type="radio" name="q13" value="b"> Stone</label>
+        <label><input type="radio" name="q13" value="c"> Mango Tree</label>
+        <label><input type="radio" name="q13" value="d"> Fish</label>
+      </div>
+
+      <div class="question">
+        <h3>14. Onion peel shows:</h3>
+        <label><input type="radio" name="q14" value="a"> Animal cell</label>
+        <label><input type="radio" name="q14" value="b"> Plant cell</label>
+        <label><input type="radio" name="q14" value="c"> Virus</label>
+        <label><input type="radio" name="q14" value="d"> Bacteria</label>
+      </div>
+
+      <div class="question">
+        <h3>15. Cheek cells are:</h3>
+        <label><input type="radio" name="q15" value="a"> Plant cells</label>
+        <label><input type="radio" name="q15" value="b"> Animal cells</label>
+        <label><input type="radio" name="q15" value="c"> Bacteria</label>
+        <label><input type="radio" name="q15" value="d"> Fungi</label>
+      </div>
+
+
+      <!-- ✅ Mathematics -->
+      <div class="question">
+        <h3>16. Sum of angles of a triangle is:</h3>
+        <label><input type="radio" name="q16" value="a"> 90°</label>
+        <label><input type="radio" name="q16" value="b"> 180°</label>
+        <label><input type="radio" name="q16" value="c"> 270°</label>
+        <label><input type="radio" name="q16" value="d"> 360°</label>
+      </div>
+
+      <div class="question">
+        <h3>17. Angles on a straight line add up to:</h3>
+        <label><input type="radio" name="q17" value="a"> 90°</label>
+        <label><input type="radio" name="q17" value="b"> 180°</label>
+        <label><input type="radio" name="q17" value="c"> 360°</label>
+        <label><input type="radio" name="q17" value="d"> 270°</label>
+      </div>
+
+      <div class="question">
+        <h3>18. Which tool is used to draw parallel lines?</h3>
+        <label><input type="radio" name="q18" value="a"> Divider</label>
+        <label><input type="radio" name="q18" value="b"> Protractor</label>
+        <label><input type="radio" name="q18" value="c"> Compass</label>
+        <label><input type="radio" name="q18" value="d"> Scale</label>
+      </div>
+
+      <div class="question">
+        <h3>19. A polygon with 3 sides is called:</h3>
+        <label><input type="radio" name="q19" value="a"> Triangle</label>
+        <label><input type="radio" name="q19" value="b"> Quadrilateral</label>
+        <label><input type="radio" name="q19" value="c"> Pentagon</label>
+        <label><input type="radio" name="q19" value="d"> Hexagon</label>
+      </div>
+
+      <div class="question">
+        <h3>20. The instrument used to measure angles is:</h3>
+        <label><input type="radio" name="q20" value="a"> Ruler</label>
+        <label><input type="radio" name="q20" value="b"> Compass</label>
+        <label><input type="radio" name="q20" value="c"> Divider</label>
+        <label><input type="radio" name="q20" value="d"> Protractor</label>
+      </div>
+
+      <button type="button" id="submitBtn" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="resultBox"></div>
+  </div>
+
+  <script>
+    // ✅ Correct answers
+    const answers = {
+      q1:"b",q2:"c",q3:"c",q4:"b",q5:"b",
+      q6:"b",q7:"b",q8:"b",q9:"a",q10:"b",
+      q11:"b",q12:"b",q13:"b",q14:"b",q15:"b",
+      q16:"b",q17:"b",q18:"c",q19:"a",q20:"d"
+    };
+
+    function submitQuiz() {
+      const form = document.getElementById("quizForm");
+      let score = 0;
+      const total = Object.keys(answers).length;
+
+      // Reset old highlights
+      form.querySelectorAll("label").forEach(l => {
+        l.classList.remove("correct","wrong");
+      });
+
+      // Check answers
+      for (let key in answers) {
+        let selected = form.querySelector(`input[name="${key}"]:checked`);
+        let correctVal = answers[key];
+
+        if (selected) {
+          if (selected.value === correctVal) {
+            score++;
+            selected.parentElement.classList.add("correct");
+          } else {
+            selected.parentElement.classList.add("wrong");
+            // ✅ Do NOT highlight the correct one if unattempted
+            let correctOption = form.querySelector(`input[name="${key}"][value="${correctVal}"]`);
+            correctOption.parentElement.classList.add("correct");
+          }
+        }
+      }
+
+      // Show result
+      document.getElementById("resultBox").innerHTML =
+        `You scored ${score} / ${total} (${Math.round(score/total*100)}%)`;
+
+      // Lock quiz after submission
+      form.querySelectorAll("input[type=radio]").forEach(inp => inp.disabled = true);
+      document.getElementById("submitBtn").disabled = true;
+      document.getElementById("submitBtn").style.background = "#ccc";
+      document.getElementById("submitBtn").style.cursor = "not-allowed";
+
+      // Update backend JSON
+      fetch("/update_progress", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({class:7, quiz:`${score}/${total}`})
+      });
+    }
+  </script>
+</body>
+</html>

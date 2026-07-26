@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Air and Burning - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/airburning.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 Air is Essential for Burning</h1>
+    <p>Select an object to cover the flame and observe what happens.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>Steps:</h3>
+        <ol>
+          <li>Light a candle.</li>
+          <li>Keep it burning in open air.</li>
+          <li>Cover the candle with a glass jar.</li>
+          <li>Observe what happens to the flame.</li>
+          <li>Record your observation in the result box.</li>
+        </ol>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <div class="candle">
+          <div class="flame"></div>
+          <div class="wick"></div>
+          <div class="candle-body"></div>
+        </div>
+
+        <p id="result" class="result-box">Waiting for interaction...</p>
+
+        <div class="objects">
+          <button data-type="glass" class="cover-btn">Glass Jar</button>
+          <button data-type="open" class="cover-btn">Open Air</button>
+        </div>
+
+        <!-- Mark Complete -->
+        <div class="complete-box">
+          <button id="markCompleteBtn" disabled>Mark as Completed</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Note -->
+    <div class="note">
+      <p><strong>Note:</strong> Fire needs oxygen to burn. If we cover it with a jar, the supply of oxygen is cut off, and the flame goes out.</p>
+    </div>
+
+    <!-- Manual -->
+    <h3>Manual:</h3>
+    <a href="{{ url_for('static', filename='manuals/class7/airburning.pdf') }}" download>
+      Download Manual (PDF)
+    </a>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/airburning.js') }}"></script>
+</body>
+</html>

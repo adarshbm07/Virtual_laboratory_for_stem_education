@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Construct Parallel Line — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/parallel_line.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📏 Construct a Line Parallel to a Given Line</h1>
+    <p>Use compass and straightedge construction virtually by following the steps.</p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Draw a straight line AB and mark a point P above it.</li>
+          <li>Draw a transversal through P intersecting AB at C.</li>
+          <li>Copy ∠C to point P using a compass.</li>
+          <li>Draw a line through P with the copied angle → this is parallel to AB.</li>
+        </ol>
+        <p><b>Observation:</b> The new line through P is parallel to AB because corresponding angles are equal.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <canvas id="constructionCanvas" width="600" height="400"></canvas>
+
+        <div class="controls">
+          <button onclick="prevStep()">⬅ Previous</button>
+          <button onclick="nextStep()">Next ➡</button>
+          <button id="markBtn" disabled>🎉 Mark as Completed</button>
+        </div>
+
+        <div id="stepDesc" class="desc-box">Step 1: Draw line AB and a point P above it.</div>
+      </div>
+    </div>
+
+    <!-- Manual Download -->
+    <div class="manual-download">
+      <h3>Manual:</h3>
+      <a class="download-btn" href="{{ url_for('static', filename='manuals/class7/parallel_line.pdf') }}" download>
+        📘 Download Manual (PDF)
+      </a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/parallel_line.js') }}"></script>
+</body>
+</html>

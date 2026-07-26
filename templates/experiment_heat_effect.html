@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Effect of Heat on Different Substances - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/heat_effect.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🔥 Effect of Heat on Different Substances</h2>
+    <p>Click on each beaker to heat the substance and observe the change.</p>
+
+    <div class="beaker-container">
+      <div class="beaker" onclick="heatSubstance('sugar', this)">
+        <img class="substance" src="{{ url_for('static', filename='images/sugar.png') }}" alt="Sugar">
+        <div class="flame hidden"></div>
+        <p>Sugar</p>
+      </div>
+      <div class="beaker" onclick="heatSubstance('wax', this)">
+        <img class="substance" src="{{ url_for('static', filename='images/wax.png') }}" alt="Wax">
+        <div class="flame hidden"></div>
+        <p>Wax</p>
+      </div>
+      <div class="beaker" onclick="heatSubstance('ammonium', this)">
+        <img class="substance" src="{{ url_for('static', filename='images/ammonium.png') }}" alt="Ammonium Chloride">
+        <div class="flame hidden"></div>
+        <p>Ammonium Chloride</p>
+      </div>
+      <div class="beaker" onclick="heatSubstance('copper', this)">
+        <img class="substance" src="{{ url_for('static', filename='images/copper.png') }}" alt="Copper Sulphate">
+        <div class="flame hidden"></div>
+        <p>Copper Sulphate</p>
+      </div>
+    </div>
+
+    <div id="result-box">
+      <h3>Observation</h3>
+      <p id="observation-text">Click a beaker to see the effect of heating.</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/heat_effect.js') }}"></script>
+</body>
+</html>

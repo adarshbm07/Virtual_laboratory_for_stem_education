@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reflection of Light - V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/reflection8.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>💡 Reflection of Light (Plane Mirror)</h1>
+    <p>👉 Drag the incident ray and observe how the reflection changes.<br>
+       📐 Law of Reflection: <b>Angle of Incidence = Angle of Reflection</b></p>
+
+    <div class="experiment-layout">
+      <!-- Steps Section -->
+      <div class="steps">
+        <h3>📝 Steps</h3>
+        <ol>
+          <li>Click and drag the blue incident ray above the mirror.</li>
+          <li>Observe how the orange reflected ray changes.</li>
+          <li>Compare the <b>angle of incidence</b> and <b>angle of reflection</b>.</li>
+        </ol>
+        <p><b>Observation:</b> The law of reflection holds: the two angles are always equal.</p>
+      </div>
+
+      <!-- Simulation Section -->
+      <div class="simulation">
+        <canvas id="mirrorCanvas" width="650" height="400"></canvas>
+
+        <div id="angleInfo">
+          <p><b>Angle of Incidence:</b> <span id="incidence">0°</span></p>
+          <p><b>Angle of Reflection:</b> <span id="reflection">0°</span></p>
+        </div>
+
+        <div class="controls">
+          <button id="markBtn" disabled>🎉 Mark as Completed</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Manual Download -->
+    <div class="manual-download">
+      <h3>Manual:</h3>
+      <a class="download-btn" href="{{ url_for('static', filename='manuals/class8/physics_reflection8.pdf') }}" download>
+        📘 Download Manual (PDF)
+      </a>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/reflection8.js') }}"></script>
+</body>
+</html>

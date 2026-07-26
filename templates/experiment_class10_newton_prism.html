@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Newton’s Prism Experiment — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_newton_prism.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>🌈 Newton’s Prism Experiment</h1>
+  <p>Observe how white light splits into seven colors of the visible spectrum using a glass prism.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Turn on the light source.</li>
+        <li>Direct the beam through the prism.</li>
+        <li>Adjust the prism to get dispersion.</li>
+        <li>Observe the rainbow spectrum.</li>
+        <li>Record your observations.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="prismCanvas" width="500" height="300"></canvas>
+
+      <div class="controls">
+        <button id="splitBtn">🔆 Split Light</button>
+        <button id="markBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_newton_prism.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/experiments/class10_newton_prism.js') }}"></script>
+</body>
+</html>

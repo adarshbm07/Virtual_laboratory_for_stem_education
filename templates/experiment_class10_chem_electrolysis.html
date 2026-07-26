@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Electrolysis of Water — V-LEARN LAB</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/class10_chemistry.css') }}">
+</head>
+<body>
+<div class="container">
+  <h1>⚡ Electrolysis of Water</h1>
+  <p>Decomposition of water into hydrogen and oxygen gases using electric current.</p>
+
+  <div class="experiment-layout">
+    <!-- Steps Panel -->
+    <div class="steps">
+      <h3>Steps:</h3>
+      <ol>
+        <li>Take acidified water in a voltameter.</li>
+        <li>Insert two electrodes and connect them to a battery.</li>
+        <li>Switch on the current.</li>
+        <li>Gas bubbles appear at both electrodes.</li>
+        <li>Hydrogen collects at cathode, oxygen at anode.</li>
+      </ol>
+    </div>
+
+    <!-- Simulation Panel -->
+    <div class="simulation">
+      <canvas id="electrolysisCanvas" width="600" height="300"></canvas>
+
+      <div class="controls">
+        <button id="startElectrolysisBtn">⚡ Start Electrolysis</button>
+        <button id="markElectrolysisBtn" disabled>✅ Mark as Completed</button>
+      </div>
+
+      <p id="result"></p>
+
+      <h3>Manual:</h3>
+      <a class="manual-link" href="{{ url_for('static', filename='manuals/class10_electrolysis.pdf') }}" download>
+        📘 Download Manual
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/experiments/class10_electrolysis.js') }}"></script>
+</body>
+</html>

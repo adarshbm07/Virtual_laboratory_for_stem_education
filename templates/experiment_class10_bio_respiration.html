@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Biology - Respiration Experiment</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/class10_bio_respiration.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h2>🌬 Respiration in Organisms - Lime Water Test</h2>
+    <p>Blow air through a straw into lime water to observe carbon dioxide effect.</p>
+
+    <div class="controls">
+      <button onclick="startExperiment()">Blow Air</button>
+      <button onclick="resetExperiment()">Reset</button>
+    </div>
+
+    <div class="experiment-box">
+      <canvas id="respCanvas" width="600" height="400"></canvas>
+    </div>
+
+    <div class="result-box">
+      <h3>Observation</h3>
+      <p id="obsText">Click "Blow Air" to start the experiment...</p>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/class10_bio_respiration.js') }}"></script>
+</body>
+</html>

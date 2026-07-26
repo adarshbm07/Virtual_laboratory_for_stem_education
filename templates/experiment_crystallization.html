@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crystallization of Salt — V-LEARN LAB</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/crystallization.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🧂 Crystallization of Salt</h1>
+    <p>Make a hot saturated solution, then cool it to grow beautiful salt crystals.</p>
+
+    <!-- Flex Layout -->
+    <div class="experiment-layout">
+
+      <!-- Steps (Left) -->
+      <div class="steps">
+        <h3>🔬 Steps</h3>
+        <ol>
+          <li>Click <b>Add Salt</b> to dissolve common salt in warm water.</li>
+          <li>Click <b>Heat</b> to create a hot <b>saturated</b> solution (no more salt dissolves).</li>
+          <li>Click <b>Cool</b> so the solubility decreases.</li>
+          <li>Click <b>Add Seed Crystal</b> to trigger crystal growth.</li>
+        </ol>
+        <p><b>Observation:</b> On cooling, excess dissolved salt starts separating out as <b>crystals</b>.</p>
+      </div>
+
+      <!-- Simulation (Right) -->
+      <div class="simulation">
+        <div class="lab">
+          <div class="burner">
+            <div class="flame" id="flame"></div>
+          </div>
+
+          <div class="beaker-area">
+            <div class="beaker" id="beaker">
+              <div class="solution" id="solution"></div>
+              <div class="crystals" id="crystals"></div>
+            </div>
+            <div class="thermo" id="temp">Temp: 25°C</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="addSaltBtn">➕ Add Salt</button>
+          <button id="heatBtn">🔥 Heat</button>
+          <button id="coolBtn">❄️ Cool</button>
+          <button id="seedBtn">🧵 Add Seed Crystal</button>
+          <button id="markBtn">✅ Mark as Completed</button>
+        </div>
+
+        <div class="status" id="status">Status: Add salt to start.</div>
+
+        <h3>Manual:</h3>
+        <a href="{{ url_for('static', filename='manuals/class7/crystallization.pdf') }}" download class="manual-btn">
+          📘 Download Manual (PDF)
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/experiments/crystallization.js') }}"></script>
+</body>
+</html>
