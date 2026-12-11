@@ -117,7 +117,7 @@ Add screenshots of:
 
 ## 👨‍💻 Developer
 
-**Adarsh B M**
+**Adarsha B M**
 
 GitHub: https://github.com/adarshbm07
 
